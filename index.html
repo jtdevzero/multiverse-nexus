@@ -1,0 +1,73 @@
+<!doctype html><html lang=hu><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Multiverse Nexus • Battleworld</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1450px;padding:0 5%;background:radial-gradient(ellipse at 70% 22%,#252044,transparent 48%),#070911;color:#faf6ee;font:16px/1.6 system-ui}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid #ffffff24}header b{letter-spacing:3px;margin-right:auto}i,small,a{color:#ffd497}small{font:12px monospace;letter-spacing:2px;text-transform:uppercase}main{display:grid;grid-template-columns:42% 58%;align-items:center}h1{font:normal clamp(40px,6vw,92px)/1 Georgia;letter-spacing:-.05em;margin:20px 0}p,footer{color:#bfc3d9}article p{max-width:430px}button,input,dialog{background:#121524;color:inherit;border:1px solid #ffffff24;border-radius:10px;padding:12px;font:inherit}button{cursor:pointer;font-size:14px}button:hover,.on{background:#ffdaa0;color:#171321}canvas{width:100%;touch-action:pan-y;cursor:grab}figure{text-align:center;margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:22px 0}section button{text-align:left;padding:20px;background:linear-gradient(125deg,#191c30,#10121e)}section button:hover small{color:inherit}strong{display:block;font:24px Georgia;margin-top:12px}dialog{color:white;width:min(510px,92%);padding:26px}dialog::backdrop{background:#030411bb;backdrop-filter:blur(7px)}input{width:100%;margin-top:20px}footer{font-size:13px} @media(max-width:760px){main{display:block}article{padding-top:25px}h1{font-size:13vw}header b{font-size:13px}button{padding:10px}figure{margin-top:12px}}
+</style>
+<header><b><i>✧</i> MULTIVERSE NEXUS</b><button onclick="cat(8)">☆ Mentések</button></header>
+<main><article><small>01 / Secret Wars · 2015</small><h1>Battleworld</h1><p>Mi marad, ha az utolsó két Föld is összeütközik? Fedezd fel Doom birodalmát a kastélytól a zombik földjéig.</p><button class=on onclick="show(0)">Doom kastélya ↗</button> <button onclick="cat(2)">A történet ↓</button></article>
+<figure><canvas id=c width=960 height=740 aria-label="Battleworld sematikus földgömbje"></canvas><div><button onclick="rot(-.65)">←</button> Húzd a forgatáshoz <button onclick="rot(.65)">→</button> <button onclick="zoom(-.15)">−</button> <button onclick="zoom(.15)">+</button></div></figure></main>
+<nav id=n></nav><input type=search id=q placeholder="Keresés minden témában…" aria-label=Keresés><section id=s></section>
+<footer>Rajongói atlasz · A térkép elrendezése illusztratív. <a href="https://share.marvel.com/comics/discover/508/secret-wars">Marvel olvasólista ↗</a></footer>
+<dialog id=d><button style="float:right" onclick="d.close()">✕</button><div id=info></div></dialog>
+<script>
+const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Mentések']
+const data=`Doomstadt|A kastélyban Doom fogadja a bárókat. A trón hatalmának titkát érdemes a felszín alatt keresni.|12,14
+Deadlands|A Pajzson túl a zombivírus még a szuperhősökből is ragadozót csinált. A fal őrei az egész bolygót védik.|2,10
+Perfection|Ultron gépei a szomszédos zombikban is felhasználható nyersanyagot látnak. Mi történik, ha a két fenyegetés egyesül?|1,10
+Greenland|A gamma-sugárzás földjén Steve Rogers egy harci dinoszaurusszal, Devil Dinosaurrel indul Bucky nyomába.|4
+Wastelands|Az idős Logan egy olyan Amerika romjait járja, ahol a gonosztevők győztek. A határon túl saját múltjának más változatai várják.|5
+Warzone|A regisztrációs törvény miatti polgárháború itt évek óta tart. Vasember és Amerika Kapitány kettészakított országot irányít.|3
+Doomgard|A Thor Corps központja. A különböző valóságok villámistenei egy gyilkosságsorozat közben saját világuk eredetét kezdik vizsgálni.|13,12
+Spider-Island|A Pókkirálynő uralma alatt Flash Thompson a Venom szimbiótával szervez ellenállást.|17
+House of M|Magneto dinasztiája uralkodik. A mutánsok többségben vannak, de az udvaron belül is akadnak trónkövetelők.|9
+Domain of Apocalypse|Apokalipszis a túlélést tekinti az érték egyetlen mércéjének. Az emberek és mutánsok közötti háború mindkét oldalt fenyegeti.|8
+New Xandar|Annihilus rajával szemben az utolsó védők a Végtelen Kövek erejére támaszkodnak.|1,2
+Manhattan|Két New York lakói ugyanazokon az utcákon találják magukat. Mit kezd egymással két Bosszúállók-csapat?|24,25
+#
+Victor von Doom|Latvéria uralkodója tudós és mágus. A megmentett világot saját családja és udvara köré szervezi.!Reed előtt végül elismeri, hogy riválisa jobb világot teremthetett volna.|0,14,15
+Stephen Strange|Doom seriffjeként ismeri a régi világot. Amikor a túlélők felébrednek, választania kell közülük és az új rend közül.!Doom megöli, miután biztonságba teleportálja a túlélőket.|6,12
+Owen Reece|Molecule Man változatai összefüggenek a világok pusztulásával.!Ő közvetíti a Beyonders erejét Doomnak, majd Reednek.|12,26
+Reed Richards|A Fantasztikus Négyes vezetője mentőhajót épít. A túlélés után azzal szembesül, hogy családja más életet él.|12,16,23
+The Maker|Az Ultimate világ Reed Richardsszá vált tudósa saját céljaira használná a megmentett valóságot.|15,25
+Miles Morales|Az Ultimate Pókember potyautasként jut fel a Cabal hajójára.!Egy zsebében maradt hamburgerrel kínálja meg Owent. Az új világban édesanyja ismét él.|14,25
+T’Challa|Wakanda királya Namorral együtt követi Strange nyomait.!A Kesztyűvel leköti Doom figyelmét, miközben Reed eljut Owenhez.|13,28
+#
+1984 · Secret Wars|A Beyonder hősöket és gonosztevőket visz egy mesterséges bolygóra. Peter Parker itt találja meg fekete ruháját. Ez a korábbi Battleworld.|7,22
+2013 · New Avengers|Az Illuminátusok dilemmája, hogy elpusztíthatnak-e egy másik Földet két univerzum megmentéséért.|18,21
+2014 · Time Runs Out|A közeledő vég szétszakítja a Bosszúállókat. Miközben a csapatok egymást üldözik, Doom a katasztrófa okát keresi.|20,22
+2015 · Secret Wars|A két utolsó Föld összeütközik. Nyolc évvel később mentőhajók nyílnak ki egy olyan világon, ahol mindenki Doomot tekinti teremtőnek.|24,25,0,23
+2016 · A kilencedik füzet|Reed és Doom vitájában az a kérdés, kire lehet rábízni a teremtés erejét.!Reed Franklin és Owen segítségével újra felépíti a multiverzumot.|14,15
+#
+Earth-616|A fő képregényes folytonosság. Innen indul Reed és T’Challa mentőhajója.|24,25,22
+Earth-1610|Az eredeti Ultimate világ. Miles és a Maker ugyaninnen származnak, mégis egészen mást akarnak a túlélés után.|16,17
+#
+Beyonders|A multiverzumon kívül működő lények. Kísérletükben az egyes valóságok Molecule Manjei időzített bombák.|14,21
+Galactus|A világfaló Battleworldön Franklin Richards oldalán jelenik meg. A fiú hatalmát jól érzékelteti, hogy még Galactus is követi.|23
+#
+Végtelen Kesztyű|Strange különleges fegyvert hagy hátra. Ez a példány kizárólag Doomstadtban működik.|18,0
+Agamotto kulcsa|Strange öröksége hozzáférést ad T’Challának és Namornak a seriff rejtett eszközeihez.|13,28
+#
+Loki · 2021|A TVA szemszögéből láthatod az elágazó idővonalakat. A variánsok megértéséhez jó kiindulópont.|31
+Doctor Strange 2 · 2022|Az őrület multiverzumában bemutatja az univerzumok ütközésének veszélyét. A képregényes előzményeket a New Avengersben találod.|20
+#
+Mi lenne, ha Strange döntene?|Rajongói felvetés. Ha a seriff nyilvánosságra hozná a régi világ emlékeit, a Thorok továbbra is Doom törvényét védenék? Vesd össze a két szerepkört.|6,13`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k,r:r.split(',').map(Number)}}))
+let fav=[],k=0;try{fav=JSON.parse(localStorage.nexus||'[]')}catch{}
+function cat(i){q.value='';k=i;render();n.scrollIntoView()}
+function render(){n.innerHTML=groups.map((x,i)=>'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
+s.innerHTML=data.map(({a,b,k:j},i)=>(q.value?(a+b.split('!')[0]).toLowerCase().includes(q.value.toLowerCase()):k==8?fav.includes(i):j==k)?'<button onclick="show('+i+')"><small>'+groups[j]+' / '+(i+1)+'</small><strong>'+a+' ↗</strong></button>':'').join('')||'Nincs megjeleníthető találat.'}
+q.oninput=render;render()
+function save(i){fav=fav.includes(i)?fav.filter(x=>x!=i):[...fav,i];try{localStorage.nexus=JSON.stringify(fav)}catch{}render();show(i)}
+function show(i){let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2><p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');d.showModal()}
+let ctx=c.getContext('2d'),angle=0,z=1,hits=[],pts=[],seed=4
+function rand(){return (seed=seed*16807%2147483647)/2147483647}
+for(let i=0;i<42000;i++){let a=rand()*6.283,b=Math.asin(rand()*2-1),v=Math.sin(a*7+b*4+Math.sin(b*10))+Math.cos(11*b+Math.sin(a*9))+rand()*.65;pts.push([a,b,v>1.8?'#ffd69b':v>.65?'#afa0ff':'#5249aa'])}
+function draw(){let g=ctx,R=275*z;g.clearRect(0,0,960,740);seed=88;for(let i=0;i<680;i++){g.fillStyle='#cccaff99';g.fillRect(rand()*960,rand()*740,rand()*3,2)}
+let glow=g.createRadialGradient(400,270,5,480,370,R*1.29);['#58407c','#241b56','#090b23','#7752ee88','#30177800'].forEach((x,i)=>glow.addColorStop([0,.44,.77,.78,1][i],x));g.fillStyle=glow;g.fillRect(0,0,960,740)
+g.strokeStyle='#e3c9ff55';g.beginPath();g.ellipse(480,370,430,110,-.33,0,7);g.stroke()
+function project(a,b){return [480+R*Math.sin(a+angle)*Math.cos(b),370-R*Math.sin(b),Math.cos(a+angle)*Math.cos(b)]}
+for(let [a,b,col] of pts){let [x,y,f]=project(a,b);if(f>0){g.fillStyle=col;g.globalAlpha=.35+.55*f;g.fillRect(x,y,2.7,2.7)}}g.globalAlpha=1;hits=[]
+for(let i=0;i<12;i++){let [x,y,f]=project(Math.floor(i/3)*Math.PI/2+[0,.52,-.65][i%3],[.08,-.58,.71][i%3]);if(f<.08)continue;let label=data[i].a;g.font='bold 23px system-ui';let w=g.measureText(label).width+24,L=Math.max(2,Math.min(958-w,x-w/2));g.fillStyle='#ffcb81';g.beginPath();g.arc(x,y,9,0,7);g.fill();g.fillStyle='#090915ee';g.fillRect(L,y-55,w,39);g.fillStyle='white';g.fillText(label,L+12,y-27);hits.push([L,y-55,w,i])}}
+function rot(v){angle+=v;draw()}function zoom(v){z=Math.max(.65,Math.min(1.15,z+v));draw()}
+let start,last;c.onpointerdown=e=>{start=last=e.clientX;c.setPointerCapture(e.pointerId)}
+c.onpointermove=e=>{if(last!=null){rot((e.clientX-last)*5/c.clientWidth);last=e.clientX}}
+c.onpointercancel=()=>last=null;c.onpointerup=e=>{last=null;if(Math.abs(e.clientX-start)>6)return;let x=e.offsetX*960/c.clientWidth,y=e.offsetY*740/c.clientHeight;for(let [l,t,w,i] of hits.reverse())if(x>=l&&x<=l+w&&y>=t&&y<t+70){show(i);break}}
+draw()</script></html>
