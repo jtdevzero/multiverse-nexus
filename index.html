@@ -2,18 +2,19 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1450px;padding:0 5%;background:radial-gradient(ellipse at 70% 22%,#252044,transparent 48%),#070911;color:#faf6ee;font:16px/1.6 system-ui}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid #ffffff24}header b{letter-spacing:3px;margin-right:auto}i,small,a{color:#ffd497}small{font:12px monospace;letter-spacing:2px;text-transform:uppercase}main{display:grid;grid-template-columns:42% 58%;align-items:center}h1{font:normal clamp(40px,6vw,92px)/1 Georgia;letter-spacing:-.05em;margin:20px 0}p,footer{color:#bfc3d9}article p{max-width:430px}button,input,dialog{background:#121524;color:inherit;border:1px solid #ffffff24;border-radius:10px;padding:12px;font:inherit}button{cursor:pointer;font-size:14px}button:hover,.on{background:#ffdaa0;color:#171321}canvas{width:100%;touch-action:pan-y;cursor:grab}figure{text-align:center;margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:22px 0}section button{text-align:left;padding:20px;background:linear-gradient(125deg,#191c30,#10121e)}section button:hover small{color:inherit}strong{display:block;font:24px Georgia;margin-top:12px}dialog{color:white;width:min(510px,92%);padding:26px}dialog::backdrop{background:#030411bb;backdrop-filter:blur(7px)}input{width:100%;margin-top:20px}footer{font-size:13px} @media(max-width:760px){main{display:block}article{padding-top:25px}h1{font-size:13vw}header b{font-size:13px}button{padding:10px}figure{margin-top:12px}}
 body{background:#05070d;color:#fff9ed;max-width:none;padding:0 6%;overflow-x:hidden}header{position:relative;z-index:2}header b{font:800 14px system-ui;letter-spacing:4px}header i{font-size:27px;vertical-align:middle}main{position:relative;min-height: min(680px,53vw);grid-template-columns:45% 55%;isolation:isolate}article{position:relative;z-index:1;pointer-events:none}article button{pointer-events:auto}article p{font-size:clamp(16px,1.35vw,21px);line-height:1.55;text-shadow:0 2px 6px black;color:#d4d8e6}h1{font:900 clamp(60px,8.85vw,164px)/.82 Arial;letter-spacing:-.075em;text-transform:uppercase;background:linear-gradient(#fff 25%,#ffddac 80%,#be8258);background-clip:text;color:transparent;margin:30px 0}figure{position:relative}canvas{display:block;width:130%;margin:-5% 0 -7% -15%;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 85%,transparent);position:relative}figure div{position:relative;display:flex;align-items:center;justify-content:center;gap:7px}button,input,dialog{border-radius:5px;background:#0f131f}button{transition:.2s}button:hover,.on{background:#ffcb86;color:#160f09}#place{min-width:45%;font-weight:bold;color:#ffda99;background:#171620;border-color:#ffc58477}section button{min-height:126px;background:radial-gradient(ellipse at 108% -30%,#443452,transparent 65%),linear-gradient(135deg,#141b2a,#0c101b);border-top:2px solid #b88e61}section button:hover{transform:translateY(-3px);color:white;border-color:#ffcd8a}section strong{font:600 22px system-ui}section button:after{content:'↗';float:right;color:#ffd497}dialog{background:linear-gradient(145deg,#22293e,#0c0f1b);border-color:#e6be8755}dialog h2{font:36px Georgia}dialog button{margin:3px}summary{cursor:pointer;color:#ffc584}nav{margin-top:24px}#sky{position:absolute;inset:0 -6vw;z-index:-1;background:radial-gradient(ellipse at 72% 45%,#29406488,transparent 52%),radial-gradient(ellipse at 56% 35%,#9f4b2b55,transparent 40%);overflow:hidden;mask-image:linear-gradient(transparent,black 15%,black 85%,transparent)}#sky span{position:absolute;width:2px;height:2px;background:white;border-radius:50%} @media(max-width:760px){header b{letter-spacing:1px;font-size:12px}h1{font-size:17vw;margin:16px 0}article p{margin:12px 0;font-size:15px}main{display:block}canvas{width:113%;margin:-4% 0 -7% -6.5%}figure div{gap:4px}#place{font-size:13px;flex:1;padding:10px 2px}figure button{min-width:36px}nav{gap:5px}nav button{font-size:13px}section{grid-template-columns:1fr 1fr;gap:8px}section button{padding:10px;overflow-wrap:anywhere}section strong{font-size:17px}section small{font-size:10px;letter-spacing:1px}}body{background:#060910}header{padding:10px 0}#stage{margin:0 -6vw;width:100vw;height:clamp(580px,78svh,940px);overflow:hidden;display:flex;align-items:center;padding:0 6vw;background:radial-gradient(ellipse at 70% 40%,#285482,transparent 58%)}#c{position:absolute;inset:0;width:100%;height:100%;margin:0;mask-image:none;touch-action:pan-y}#stage:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#050912fa,#060a12bb 24%,transparent 55%),linear-gradient(0deg,#060910,transparent 25%);pointer-events:none;z-index:1}article{width:45%}article h1{font-size:clamp(42px,6.6vw,114px);overflow-wrap:anywhere;line-height:.96;letter-spacing:-.06em}article p{font-size:17px}#pathbar,aside,#statusX{position:absolute;z-index:2;display:flex;gap:6px;left:6vw}#pathbar{top:22px}aside{bottom:42px;width:88vw}#statusX{bottom:12px;color:#cad3e2;font:11px monospace}select{font:600 16px system-ui;color:#ffe0ac;background:#0c1323dd;border:1px solid #e6ca9266;border-radius:6px;min-width:0;width:min(320px,55%);padding:10px}#pathbar button{font:12px monospace}#stage button:not(.on){background:#101829bf;color:white}#stage button:disabled{opacity:.4}#stage article button{padding:14px 18px}#stage article{position:relative}nav{scroll-margin:20px}dialog{overscroll-behavior:contain}
-@media(max-aspect-ratio: 118/100),(max-width:760px){#stage{height:clamp(680px,88svh,920px);align-items:end;padding-bottom:106px}#stage:before{background:linear-gradient(0deg,#060910 14%,#060910e6 32%,transparent 60%)}article{width:100%}article h1{font-size:clamp(32px,9vw,66px);margin:10px 0}article p{font-size:14px;margin:9px 0}#pathbar button{font-size:11px;padding:9px 6px}aside button{padding:8px}#statusX{font-size:10px}#stage article button{padding:11px}#c{height:74%}}</style>
-<header><b><i>✧</i> MULTIVERSE NEXUS</b><button onclick="cat(11)">☆ Mentések</button></header>
+@media(max-aspect-ratio: 118/100),(max-width:760px){#stage{height:clamp(680px,88svh,920px);align-items:end;padding-bottom:106px}#stage:before{background:linear-gradient(0deg,#060910 14%,#060910e6 32%,transparent 60%)}article{width:100%}article h1{font-size:clamp(32px,9vw,66px);margin:10px 0}article p{font-size:14px;margin:9px 0}#pathbar button{font-size:11px;padding:9px 6px}aside button{padding:8px}#statusX{font-size:10px}#stage article button{padding:11px}#c{height:74%}}#tour{position:fixed;inset:0;margin:auto;padding:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:#050919;border:none;overflow:hidden}#walk{width:100%;height:100%;margin:0;mask:none;touch-action:none}#tour .hud,#tour .pad{position:absolute;left:0;width:100%;padding:16px;text-align:center;background:linear-gradient(#050812e6,transparent);top:0}#tour .pad{top:auto;bottom:0;background:linear-gradient(transparent,#070a15ed);font-size:12px;padding-bottom:max(18px,env(safe-area-inset-bottom))}#tour button{touch-action:none;user-select:none;min-width:42px}#tour select{max-width:42%}#tourBtn{margin-left:auto}.art{background-size:300% 300%;aspect-ratio:1;border-radius:6px;margin:12px 0}.thumb{display:block;height:112px;width:112px;max-width:100%;background-size:300% 300%;margin:0 0 12px;border-radius:5px}#info h2{margin-bottom:10px}#tour small{color:white;text-shadow:0 1px 5px #000}@media(max-width:600px){#tour .hud{padding:9px 2px}#tour button{padding:10px 6px;font-size:12px}#tourBtn{margin:0;width:100%}}#gallery{display:flex;overflow:auto;gap:14px;padding:14px 0;scroll-snap-type:x mandatory}#gallery button{min-width:clamp(170px,22vw,285px);scroll-snap-align:start;text-align:left;font-size:18px}#gallery .art{display:block;margin:0 0 8px}#gallery button:hover{color:white;background:#292432}</style><link rel=stylesheet href="visions.css">
+<header><b><i>✧</i> MULTIVERSE NEXUS</b><button onclick="cat(11)">☆ Mentések</button><button id=tourBtn class=on onclick="explore(0)">Doom kastélya · 3D ↗</button>
+<dialog id=tour><canvas id=walk></canvas><div class=hud><select id=whereX aria-label="Helyszín" onchange="explore(+this.value)"></select><button onclick="resetCam();view()">Alaphelyzet</button><button onclick="tour.close()">Bezárás ×</button></div><div class=pad><small id=stopX></small><br><button data-key=a>◀</button><button data-key=w>▲</button><button data-key=s>▼</button><button data-key=d>▶</button> <button onclick="show(sceneId)">Adatlap</button><br>Húzd a nézetet · Mozgás WASD vagy a gombok</div></dialog></header>
 <main id=stage><canvas id=c aria-label="Térbeli atlasz, húzással forgatható"></canvas>
 <div id=pathbar><button onclick="travel(0)">01 / Kozmosz</button><button onclick="travel(1)">02 / Bolygó</button><button onclick="travel(2)">03 / Felszín</button></div>
 <article><small id=eyebrow></small><h1 id=titleX></h1><p id=desc></p><button class=on id=enter></button> <button id=read>Dosszié ↗</button></article>
 <aside><button aria-label="Előző" onclick="step(-1)">←</button><select id=picker aria-label="Úti cél"></select><button aria-label="Következő" onclick="step(1)">→</button><button id=backX onclick="travel(level-1)">Vissza</button></aside>
 <div id=statusX></div></main>
-<nav id=n></nav><input type=search id=q placeholder="Keresés minden témában…" aria-label=Keresés><section id=s></section>
-<footer>Rajongói atlasz · A tájak és az útvonalak művészi illusztrációk. <a href="https://share.marvel.com/comics/discover/508/secret-wars">Marvel olvasólista ↗</a></footer>
+<small>Tárlatvezetés · 09 helyszín</small><div id=gallery></div><nav id=n></nav><input type=search id=q placeholder="Keresés minden témában…" aria-label=Keresés><section id=s></section>
+<footer>Rajongói atlasz · A helyszínképek AI-val készített illusztrációk. A 3D terek művészi értelmezések. <a href="https://share.marvel.com/comics/discover/508/secret-wars">Marvel olvasólista ↗</a></footer>
 <dialog id=d><button style="float:right" onclick="d.close()">✕</button><div id=info></div></dialog>
 <script>
-const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Új tartományok','Hősök','Csapatok','Mentések','Világ','Helyszínek','Szereplő','Tárgy']
+const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Új tartományok','Hősök','Csapatok','Mentések','Világ','Helyszínek','Szereplő','Tárgy','Tárlatok']
 const data=`Doomstadt|A kastélyban Doom fogadja a bárókat. A trón hatalmának titkát érdemes a felszín alatt keresni.|12,14
 Deadlands|A Pajzson túl a zombivírus még a szuperhősökből is ragadozót csinált. A fal őrei az egész bolygót védik.|2,10
 Perfection|Ultron gépei a szomszédos zombikban is felhasználható nyersanyagot látnak. Mi történik, ha a két fenyegetés egyesül?|1,10
@@ -98,14 +99,27 @@ Ultron|A gépi intelligencia Perfection területéről indít támadásokat. A z
 Kitty Pryde|A szilárd anyagon áthaladó mutáns egyik változata Star-Lordban elveszített szerelmét idézi fel. A találkozás egyoldalú emlékei mutatják meg, milyen nehéz más világok túlélőivel újrakezdeni.|49,22
 #
 A mentőhajó|A Future Foundation olyan zárt rendszert tervez, amely a saját univerzumán kívül is életben tartja az utasokat. Két hajó marad fenn, két egészen eltérő utaslistával. • Secret Wars #1–3|52,15,17
-Mjolnir|Battleworldön a kalapács a törvény jele. Amikor ugyanazt a jelvényt viselő Thorok egymással kerülnek szembe, kiderül, hogy a fegyver birtoklása önmagában nem válasz arra, kit kell követni. • Thors #4|53,48`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k:k==12?3:k==14?1:k==15?5:k==8?0:k==9?1:k,r:r.split(',').map(Number)}}))
+Mjolnir|Battleworldön a kalapács a törvény jele. Amikor ugyanazt a jelvényt viselő Thorok egymással kerülnek szembe, kiderül, hogy a fegyver birtoklása önmagában nem válasz arra, kit kell követni. • Thors #4|53,48
+#
+A várkapu őrei|Doomstadt · A híd szűk bejárata és a fölé magasodó tornyok már az udvar előtt kijelölik a hatalom rendjét. Indulj egyenesen, majd a kapu után fordulj vissza. A kastélyból nézve ugyanaz a híd már a városba vezető egyetlen ellenőrzött út. A képregényben a bárók Doom elé járulnak, a Thorok pedig a törvényét képviselik. • Secret Wars #2|0,12,53
+Az elnéptelenedett utca|Deadlands · A romok között először a megmaradt utcahálózatot figyeld meg. Az egykori menekülőutak ugyanúgy segítik a fertőzöttek mozgását. A Pajzs védőinek ezért jelent veszélyt egyetlen rés is a falon. • Marvel Zombies (2015) #1|1,39,64
+A gépek rendje|Perfection · A szabályos toronysorok ugyanazt a formát ismétlik. Ultron szemében egy elvesztett egység pótolható. Hasonlítsd össze a szomszédos Deadlands romjaival, ahol a fertőzés minden testet a maga módján alakít át. • Age of Ultron vs. Marvel Zombies #1|2,67,1
+Wakanda látóhatára|Wakanda · A teraszos tornyok fölött képzeld el egy második Föld körvonalát. T’Challa első találkozása az ütközéssel egy helyi felfedezőúton történik. Az első kérdés még az, hogyan védheti meg a mellette állókat. Hamarosan már két világ lakóiról kell döntenie. • New Avengers #1|56,18,63
+Otthon a labor fölött|Baxter Building · Nézz fel a középső toronyra. A Fantasztikus Négyes történeteiben a magánélet és az ismeretlen kutatása ugyanazon a címen fér meg. A végső mentőterv ezt a biztonságot bontja meg. Ki dönthet arról, melyik családnak jut hely? • Secret Wars #1|57,69,41
+Két főváros|Latvéria · Nézd meg a hegyek közé zárt utcákat, majd térj át Doomstadtba. Az egyik helyen Victor egy ország uralkodója, a másikon a teremtés történetének központi alakja. Milyen építészeti részlettel lehetne érzékeltetni a különbséget?|58,0,12
+Arcadia oszlopsora|Arcadia · A nyitott térből jól látszik, mennyi irányból közelíthető meg a csarnok. A sziget hétköznapjait az A-Force védi. Egy határátlépés után a közösség vezetőjének saját társai előtt kell megindokolnia Doom törvényét. • A-Force #1|33,54,65
+A napisten árnyéka|Egyptia · Állj az obeliszkek közé, majd nézz fel a piramis csúcsára. A táj központi alakzata irányt ad az egész városnak. A tartomány történetében az égitestek rendje a hatalom rendjével is összefügg. • Secret Wars Journal #2|36,55
+Kinek világít a város?|2099 · A magas homlokzatok között csak keskeny sáv marad az égből. Ebben a jövőben az Alchemax saját Bosszúállókat működtet. Vesd össze őket Arcadia védelmezőivel. Ki kérheti számon a hősöket, ha egy döntésük a lakók helyett a megbízónak kedvez? • Secret Wars 2099 #1|37,33,62`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k:k==11?3:k==12?13:k==13?1:k==14?5:k==15?16:k==8?0:k==9?1:k,r:r.split(',').map(Number)}}))
+const artIds=[0,1,2,56,57,58,33,36,37]
+function art(i,cls='art'){let j=i>=71?i-71:artIds.indexOf(i);return j<0?'':'<span class="'+cls+'" style="display:block;background-position:'+j%3*50+'% '+Math.floor(j/3)*50+'%"></span>'}
+gallery.innerHTML=artIds.map((id,j)=>'<button onclick="show('+(71+j)+')">'+art(id)+data[id].a+' ↗</button>').join('')
 let fav=[],k=0;try{fav=JSON.parse(localStorage.nexus||'[]')}catch{}
 function cat(i){q.value='';k=i;render();n.scrollIntoView()}
-function render(){n.innerHTML=groups.map((x,i)=>i==8||i==9||i==12||i>13?"":'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
-s.innerHTML=data.map(({a,b,k:j},i)=>(q.value?(a+b.split('!')[0]).toLowerCase().includes(q.value.toLowerCase()):k==11?fav.includes(i):j==k)?'<button onclick="show('+i+')"><small>'+groups[j]+' / '+(i+1)+'</small><strong>'+a+'</strong></button>':'').join('')||'Nincs megjeleníthető találat.'}
+function render(){n.innerHTML=groups.map((x,i)=>i==8||i==9||i==12||(i==14||i==15)?"":'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
+s.innerHTML=data.map(({a,b,k:j},i)=>(q.value?(a+b.split('!')[0]).toLowerCase().includes(q.value.toLowerCase()):k==11?fav.includes(i):j==k)?'<button onclick="show('+i+')">'+art(i,'thumb')+'<small>'+groups[j]+' / '+(i+1)+'</small><strong>'+a+'</strong></button>':'').join('')||'Nincs megjeleníthető találat.'}
 q.oninput=render;render()
 function save(i){fav=fav.includes(i)?fav.filter(x=>x!=i):[...fav,i];try{localStorage.nexus=JSON.stringify(fav)}catch{}render();show(i)}
-function show(i){if(location.hash!="#entry-"+i)history.pushState(null,"","#entry-"+i);let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2><p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');let w=regions.findIndex(list=>list.includes(i));if(w>=0)info.innerHTML+='<p><button class=on onclick="land('+w+','+regions[w].indexOf(i)+')">Repülés ide ↗</button></p>';d.showModal();d.scrollTop=0}
+function show(i){if(location.hash!="#entry-"+i)history.pushState(null,"","#entry-"+i);let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2>'+art(i)+'<p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');let w=regions.findIndex(list=>list.includes(i));if(w>=0)info.innerHTML+='<p><button class=on onclick="land('+w+','+regions[w].indexOf(i)+')">Repülés ide ↗</button></p>';let target=i>=71?artIds[i-71]:i;if(regions.some(a=>a.includes(target)))info.innerHTML+='<button class=on onclick="explore('+target+')">Szabad séta · 3D</button>';d.showModal();d.scrollTop=0}
 function land(w,j){d.close();world=w;stage.scrollIntoView();travel(2,j)}
 const vs="attribute vec2 pos;void main(){gl_Position=vec4(pos,0.,1.);}",fs="precision highp float;\nuniform vec2 res;\nuniform float mode,seed,turn,depth,fly;\nuniform vec3 tint;\nfloat hash(vec2 p){vec3 a=fract(vec3(p.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}\nfloat noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}\nmat2 rot(float a){return mat2(cos(a),sin(a),-sin(a),cos(a));}\nfloat fb(vec2 p){float v=0.,a=.54;for(int i=0;i<5;i++){v+=a*noise(p);p=rot(.72)*p*2.08+4.;a*=.5;}return v;}\nfloat ridge(vec2 p){p+=seed*12.;return noise(p)*.65+noise(p*2.7)*.25+noise(p*6.)*.1;}\nfloat surface(vec2 a){\nfloat k=ridge(a*.62),side=smoothstep(.12,2.4,abs(a.x+.45*sin(a.y)));\nfloat city=hash(floor(a*2.)+seed);\nreturn .12+side*k*k*(2.5+.7*sin(seed))+((mod(seed,3.)<1.&&a.y>3.&&city>.51)?city*city*1.75:0.);\n}\nvoid main(){\nvec2 uv=(gl_FragCoord.xy-.5*res)/res.y;float wide=res.x/res.y;\nuv.x-=wide>1.18?wide*.17:0.;uv.y-=wide>1.18?0.:.09;\nuv/=1.+fly*3.;\nvec2 p=uv*rot(.28);float r=length(uv);\nvec3 gold=vec3(1.,.57,.24),blue=vec3(.27,.58,1.);\nfloat mist=fb(p*3.+seed);\nvec3 col=vec3(.012,.019,.05)+mix(blue,tint,mist)*pow(mist,4.)*1.35;\nfor(int i=0;i<3;i++){vec2 h=p*(130.+float(i)*78.)+turn*.35;float a=hash(floor(h));col+=smoothstep(.95,1.,a)*exp(-length(fract(h)-.5)*15.)*2.;}\nif(mode<.5){\nvec2 v=p*vec2(1.,1.85);float rad=length(v);\nvec2 b=rot(rad*6.+turn)*v;\nfloat arms=pow(.5+.5*cos(3.*atan(b.y,b.x)+mist*4.),3.);\nfloat dust=fb(b*12.+seed);\ncol+=(tint*2.+vec3(.33))*exp(-rad*4.8)*(.35+arms)*dust*3.4;\ncol+=gold*exp(-rad*14.)*3.+vec3(1.,.88,.62)*exp(-rad*50.)*5.;\ncol+=tint*.014/(.006+abs(rad-.49))*smoothstep(.2,.8,mist);\ncol+=gold*.003/(.002+abs(v.y))*exp(-rad*4.);\n}else if(mode<1.5){\nvec2 v=uv/(.367+depth*.07);float l=length(v);\nvec3 sun=normalize(vec3(-.84,.53,.23));\nif(l<=1.){\nvec3 n=vec3(v,sqrt(max(0.,1.-l*l)));vec3 q=n;q.xz=rot(turn)*q.xz;\nvec2 w=vec2(atan(q.x,q.z),asin(q.y))*2.6+seed;\nfloat h=fb(w),m=fb(w*3.+h*2.);\nfloat light=max(.0,dot(n,sun));float edge=pow(1.-n.z,3.);\nvec3 rock=mix(vec3(.026,.11,.21),mix(tint,vec3(.82,.66,.48),m)*m,smoothstep(.43,.48,h));\nfloat clouds=smoothstep(.57,.74,fb(w*1.8+m*.8));\ncol=mix(rock,vec3(.95),clouds*.82)*(.09+light*1.65);\ncol+=gold*pow(m,9.)*16.*(1.-light)+blue*edge*(.55+light*4.);\ncol+=gold*.003/(.004+abs(h-.455))*smoothstep(.43,.7,m);\n}else{col+=(blue*.6+gold*max(0.,-v.x+v.y))*exp((1.-l)*23.);}\nfloat orbit=length(p*vec2(1.,2.85));\nif(l>1.||p.y<0.)col+=gold*(.00085/(.001+abs(orbit-.51))+.0003/(.001+abs(orbit-.55)));\n}else{\nvec3 ro=vec3(turn,1.18,depth*3.);\nvec3 rd=normalize(vec3(uv.x,uv.y-.16,1.));\nfloat haze=exp(-abs(rd.y)*5.);\ncol+=tint*haze*.9+gold*.024/(.016+length(uv-vec2(-.21,.19)));\nfloat ds=length(uv-vec2(-.21,.19));if(ds<.066)col=vec3(1.,.91,.73);\nfloat t=.25;\nfor(int i=0;i<76;i++){\nvec3 x=ro+t*rd;vec2 a=x.xz;\nfloat k=ridge(a*.62),side=smoothstep(.12,2.4,abs(a.x+.45*sin(a.y)));\nfloat height=.12+side*k*k*(2.5+.7*sin(seed));\nfloat city=hash(floor(a*2.)+seed);\nif(mod(seed,3.)<1.&&a.y>3.&&city>.51)height+=city*city*1.75;\nif(x.y<height){\nfloat stepSize=(.043+t*.043)*.5;\nfor(int j=0;j<6;j++){t+=x.y<surface(x.xz)?-stepSize:stepSize;stepSize*=.5;x=ro+t*rd;}\na=x.xz;float grain=fb(a*8.);\ncol=mix(vec3(.022,.032,.07),tint,k*grain*1.4);\ncol*=clamp(.65+(surface(a+vec2(.02,0))-surface(a)) * 30.,.22,1.35);col+=gold*pow(grain,6.)*2.;\nif(side<.1)col=tint*(grain+.25)+gold*pow(grain,5.)*3.;\nif(city>.51&&mod(seed,3.)<1.&&a.y>3.)col*=.35+step(.88,fract(x.y*17.))*2.;\ncol=mix(col,tint*.74,smoothstep(2.,14.,t));break;}\nt+=.043+t*.043;if(x.y>4.)break;\n}}\ncol+=vec3(.9,.76,.55)*pow(fly,5.);\ngl_FragColor=vec4(pow(max(col,vec3(0.)),vec3(.84)),1.);\n}"
 const worlds=[55,24,25],regions=[[0,1,2,3,4,5,6,7,8,9,10,11,33,34,35,36,37,38,39,40],[56,57,58,59],[60,61,62]]
@@ -136,11 +150,11 @@ let list=level?regions[world]:worlds,idx=level?site:world,id=list[idx]
 picker.innerHTML=list.map((j,i)=>'<option value="'+i+'">'+(level?data[j].a:names[i])+'</option>').join('')
 picker.value=idx;backX.disabled=!level
 Array.from(pathbar.children).forEach((el,i)=>el.classList.toggle('on',level==i))
-eyebrow.textContent=['MULTIVERSE NEXUS  /  3.0',names[world]+'  /  PÁLYÁN',names[world]+'  /  FELSZÍN'][level]
+eyebrow.textContent=['MULTIVERSE NEXUS  /  4.0',names[world]+'  /  PÁLYÁN',names[world]+'  /  FELSZÍN'][level]
 titleX.textContent=level?data[id].a:names[world]
 desc.textContent=level===0?['Húsz tartomány egyetlen bolygón. Indulj el Doom kastélyától a Pajzs túlsó oldaláig.','Az Illuminátusok otthona. Kövesd az ütközések nyomait Wakandától Latvériáig.','Miles Morales és a Maker világa. Fedezd fel az Ultimate univerzumot az utolsó ütközés előtt.'][world]:data[id].b.split(/[.!•]/)[0]+'.'
-enter.textContent=level==0?'Belépés az univerzumba →':level==1?'Leszállás ↓':depth>=1?'Útvonal eleje ↺':'Repülés tovább →'
-enter.onclick=()=>travel(level+1)
+enter.textContent=level==0?'Belépés az univerzumba →':level==1?'Leszállás ↓':depth>=1?'Útvonal eleje ↺':'Szabad séta →'
+enter.onclick=()=>level==2?explore(id):travel(level+1)
 read.onclick=()=>show(level?id:worlds[world])
 statusX.textContent=(gl?'WebGL 3D':'Egyszerű nézet · WebGL nem érhető el')+'  /  '+(idx+1)+' – '+list.length+(gl?'  ·  Húzd oldalra vagy válassz célt':'  ·  Állókép')
 }
@@ -163,5 +177,102 @@ c.onpointermove=e=>{if(x0==null||busy)return;turn+=(e.clientX-x0)*3/c.clientWidt
 c.onpointercancel=()=>x0=null;c.onpointerup=e=>{x0=null;if(Math.abs(e.clientX-startX)<5)travel(level+1)}
 onresize=()=>paint();c.onwebglcontextlost=e=>e.preventDefault();c.onwebglcontextrestored=()=>{setup();paint()}
 setup();refresh();paint()
+let faces=[],walls=[],cam={},theme=0,sceneId=0
+const tau=Math.PI*2
+function build(id){
+sceneId=id;faces=[];walls=[]
+theme=({0:0,1:1,2:2,56:3,57:4,58:5,33:6,36:7,37:8})[id]??(1+id%8)
+let seed=id+27,rand=()=>((seed=seed*16807%2147483647)/2147483647)
+let hue=[164,14,198,43,207,149,186,32,300][theme]
+function solid(x,z,y,r,h,top=r,n=4,light=28,block=false,stretch=1){
+let ring=(a,b)=>Array.from({length:n},(_,i)=>[x+a*Math.cos((i+.5)*tau/n),b,z+stretch*a*Math.sin((i+.5)*tau/n)])
+let lo=ring(r,y),hi=ring(top,y+h)
+if(block)walls.push([x,z,r*(n==4?.71:1),stretch*r*(n==4?.71:1)])
+for(let i=0;i<n;i++){let j=(i+1)%n;faces.push([[lo[i],lo[j],hi[j],hi[i]],light>75?'hsl('+hue+',98%,74%)':'hsl('+(light>48?hue:218)+',27%,'+Math.round(light*(.76+.27*Math.cos(i*tau/n)))+'%)'])}
+if(top)faces.push([hi,'hsl('+hue+',30%,'+light+'%)'])}
+function tower(x,z,r,h,style){
+let n=[8,4,4,12,4,6,8,4,4][style],l=[23,27,40,52,47,37,71,57,21][style]
+if(style==7){solid(x,z,0,r,h,0,4,l,true);return}
+solid(x,z,0,r,h,r,n,l,true)
+if(style!==7){for(let j=0;j<n;j++){
+let a=(j+1)*tau/n,R=r*Math.cos(Math.PI/n)+.018
+for(let yy=1;yy<h-.9;yy+=style===0?2.1:1.55){
+let p=(u,v)=>[x+R*Math.cos(a)-u*Math.sin(a),yy+v,z+R*Math.sin(a)+u*Math.cos(a)]
+let w=Math.min(r*.145,.22)
+faces.push([[p(-w,0),p(w,0),p(w,.56),p(0,style==0?.97:.56),p(-w,.56)],rand()>.42?'#ffc87a':'#0e192c'])}}}
+let floors=Math.floor(h/(style==0?2.1:1.15))
+for(let i=1;i<=floors;i++)solid(x,z,i*h/(floors+1),r*1.025,.095,r*1.025,n,style==1?34:88)
+if([0,5,6].includes(style)){
+solid(x,z,h,r*1.14,.36,r*1.14,n,48);solid(x,z,h+.36,r*1.14,r*2.7,0,n,theme==6?54:19)
+}else if(style==3){solid(x,z,h,r,1.2,r*1.5,n,64);solid(x,z,h+1.2,r*1.5,.9,0,n,38)}
+else{solid(x,z,h,r*.7,1.3,r*.7,n,l);solid(x,z,h+1.3,.09,2,0,4,89)}}
+for(let i=0;i<38;i++){let a=tau*i/38;solid(Math.cos(a)*49,Math.sin(a)*49+12,-2,7+rand()*9,5+rand()*17,0,6,25)}
+for(let side of [-1,1]){
+for(let i=0;i<9;i++){
+let z=-12+i*5,x=side*(8+rand()*2)
+tower(x,z,1.6+rand(),3+rand()*(theme==8?20:8),theme)
+tower(side*(16+rand()*4),z,2.4,4+rand()*16,theme)}
+for(let i=0;i<10;i++){let z=i*3-10;solid(side*3,z,0,.19,1.4,.15,4,30);solid(side*3,z,1.4,.19,.35,.19,4,90)}
+}
+if(theme===0){
+for(let sign of [-1,1]){
+tower(sign*3,5,1.7,8,0);tower(sign*5,15,2,12,0)
+for(let i=0;i<5;i++){solid(sign*5,6+i*2,0,1.45,4,1.45,4,25,true);solid(sign*5,6+i*2,4,.65,.7,.65,4,39)}
+tower(sign*2.9,21,1.65,14,0)}
+for(let i=-3;i<=3;i++)solid(i*.8,5,6.7,.34,.65,.34,4,36);solid(0,5,5,3.8,1.7,3.8,4,29,false,.3)
+for(let i=-1;i<=1;i++)solid(i,5,5.25,.25,1.15,.25,4,88,false,4)
+tower(0,24,3,18,0);solid(0,16,0,1.5,.6,1.4,8,50,true);solid(0,16,.6,.7,2,.15,6,91)
+}else if(theme==7){tower(0,21,11,12,7);for(let x of [-4,4])solid(x,6,0,.8,8,.1,4,62,true)}
+else if(theme==6){for(let x=-5;x<=5;x+=2)solid(x,13,0,.5,6,.45,8,71,true);solid(0,13,6,9,2,0,4,65,false,.45)}
+else if(theme==3){for(let i=-2;i<=2;i++)tower(i*3.6,17+Math.abs(i)*2,1.65,18-Math.abs(i)*5,3)}
+else if(theme==4){tower(0,18,4,23,4);for(let i=0;i<3;i++)solid(0,17,17+i*2,4.6,.32,4.6,4,76)}
+else{for(let i=-1;i<=1;i++)tower(i*5,17+Math.abs(i)*4,2.5,theme==1?4+rand()*4:16+rand()*6,theme)}
+resetCam()}
+function resetCam(){cam={x:0,z:-11,y:1.8,a:0,b:.18}}
+function view(){
+let g=walk.getContext('2d'),W=walk.width,H=walk.height,F=Math.min(W*.88,H*.92),{x,z,y,a,b}=cam,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b)
+let horizon=H/2+F*Math.tan(b),sky=g.createLinearGradient(0,0,0,H)
+sky.addColorStop(0,'#080e25');sky.addColorStop(.55,['#609b95','#e46b42','#6696c5','#f2ba6f','#9ebbe3','#a69377','#77cce9','#ffc672','#ac4999'][theme]);sky.addColorStop(1,'#e1bd92');g.fillStyle=sky;g.fillRect(0,0,W,H)
+g.fillStyle='#ffedb9';g.beginPath();g.arc(W/2+Math.sin(-a-.26)*F,horizon-.36*F,F*.068,0,tau);g.fill()
+g.fillStyle='#202537';g.fillRect(0,horizon,W,H)
+for(let i=0;i<180;i++){g.fillStyle='rgba(255,244,197,.45)';g.fillRect(((i*173.16-a*100)%W+W)%W,(i*157.3)%Math.max(1,H*.35),1.3,1.3)}
+let draw=[]
+function camera([X,Y,Z]){let dx=X-x,dz=Z-z,dy=Y-y,t=dx*sa+dz*ca;return [dx*ca-dz*sa,dy*cb-t*sb,t*cb+dy*sb]}
+function add(poly,color){
+let pts=poly.map(camera),out=[]
+for(let i=0;i<pts.length;i++){let p=pts[i],q=pts[(i+1)%pts.length];if(p[2]>=.14)out.push(p)
+if((p[2]>=.14)!=(q[2]>=.14)){let t=(.14-p[2])/(q[2]-p[2]);out.push([p[0]+t*(q[0]-p[0]),p[1]+t*(q[1]-p[1]),.14])}}
+if(out.length<3)return
+let xy=out.map(([u,v,d])=>[W/2+F*u/d,H/2-F*v/d])
+if(xy.every(p=>p[0]<0)||xy.every(p=>p[0]>W)||xy.every(p=>p[1]<0)||xy.every(p=>p[1]>H))return
+draw.push([out.reduce((t,p)=>t+p[2],0)/out.length,xy,color])}
+for(let i=-16;i<34;i+=2)for(let [l,r,col] of [[-3,3,i%4?'#37394a':'#414153'],[-3,-2.91,'#c6a575'],[2.91,3,'#c6a575']])add([[l,0,i],[r,0,i],[r,0,i+2],[l,0,i+2]],col)
+for(let f of faces)add(...f)
+draw.sort((a,b)=>b[0]-a[0])
+for(let [t,pts,col] of draw){g.beginPath();for(let [u,v] of pts)g.lineTo(u,v);g.closePath();g.fillStyle=col;g.fill();g.strokeStyle=col;g.lineWidth=.55;g.stroke()}
+}
+
+const destinations=regions.flat()
+whereX.innerHTML=destinations.map(i=>'<option value="'+i+'">'+data[i].a+'</option>').join('')
+function sizeWalk(){if(!tour.open)return;let r=Math.min(1.6,1250/Math.max(innerWidth,innerHeight));walk.width=innerWidth*r;walk.height=innerHeight*r;view()}
+function explore(id){d.close();build(id);whereX.value=id;whereX.blur?.();stopX.textContent=data[id].a+' · '+(id===0?'A kapun át az udvarra':'Szabad séta');if(!tour.open)tour.showModal();sizeWalk()}
+addEventListener('resize',sizeWalk)
+function move(dx,dz){
+let X=cam.x+dx*Math.cos(cam.a)+dz*Math.sin(cam.a),Z=cam.z+dz*Math.cos(cam.a)-dx*Math.sin(cam.a)
+let free=(x,z)=>Math.abs(x)<22&&z>-15&&z<32&&!walls.some(([a,b,r,s])=>Math.abs(x-a)<r+.22&&Math.abs(z-b)<s+.22)
+if(free(X,cam.z))cam.x=X;if(free(cam.x,Z))cam.z=Z
+stopX.textContent=data[sceneId].a+' · '+(sceneId===0?(cam.z<4?'Külső híd':cam.z<7?'Kapu':cam.z<19?'Belső udvar':'Öregtorony'):'Szabad séta')}
+let held=new Set(),loopId=0,stamp=0,dragX=null
+function loop(now){loopId=0;if(!held.size||!tour.open||d.open){held.clear();return}
+let t=Math.min(.07,(now-stamp)/1000);stamp=now;let h=x=>Number(held.has(x))
+cam.a+=t*1.6*(h('arrowright')-h('arrowleft'))
+move((h('d')-h('a'))*t*5,(h('w')+h('arrowup')-h('s')-h('arrowdown'))*t*5);view();loopId=requestAnimationFrame(loop)}
+function hold(k){held.add(k);if(!loopId){stamp=performance.now()-30;loopId=requestAnimationFrame(loop)}}
+for(let b of tour.querySelectorAll('[data-key]')){b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);hold(b.dataset.key)};b.onlostpointercapture=()=>held.delete(b.dataset.key);b.onclick=e=>{if(!e.detail){let k=b.dataset.key;hold(k);setTimeout(()=>held.delete(k),160)}}}
+addEventListener('keydown',e=>{let k=e.key.toLowerCase();if(tour.open&&!d.open&&e.target!==whereX&&['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright'].includes(k)){e.preventDefault();hold(k)}})
+addEventListener('keyup',e=>held.delete(e.key.toLowerCase()));addEventListener('blur',()=>held.clear())
+walk.onpointerdown=e=>{walk.setPointerCapture(e.pointerId);dragX=[e.clientX,e.clientY]}
+walk.onpointermove=e=>{if(!dragX)return;cam.a-=(e.clientX-dragX[0])*.007;cam.b=Math.min(1.1,Math.max(-.65,cam.b+(e.clientY-dragX[1])*.005));dragX=[e.clientX,e.clientY];view()}
+walk.onlostpointercapture=()=>dragX=null;tour.onclose=()=>held.clear()
 function route(){let match=location.hash.match(/^#entry-(\d+)$/);if(match&&data[+match[1]])show(+match[1]);else d.close()}
 onpopstate=route;d.onclose=()=>{if(location.hash.startsWith('#entry-'))history.replaceState(null,'',location.pathname+location.search)};route()</script></html>
