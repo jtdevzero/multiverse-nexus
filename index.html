@@ -1,15 +1,19 @@
 <!doctype html><html lang=hu><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Multiverse Nexus • Battleworld</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1450px;padding:0 5%;background:radial-gradient(ellipse at 70% 22%,#252044,transparent 48%),#070911;color:#faf6ee;font:16px/1.6 system-ui}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid #ffffff24}header b{letter-spacing:3px;margin-right:auto}i,small,a{color:#ffd497}small{font:12px monospace;letter-spacing:2px;text-transform:uppercase}main{display:grid;grid-template-columns:42% 58%;align-items:center}h1{font:normal clamp(40px,6vw,92px)/1 Georgia;letter-spacing:-.05em;margin:20px 0}p,footer{color:#bfc3d9}article p{max-width:430px}button,input,dialog{background:#121524;color:inherit;border:1px solid #ffffff24;border-radius:10px;padding:12px;font:inherit}button{cursor:pointer;font-size:14px}button:hover,.on{background:#ffdaa0;color:#171321}canvas{width:100%;touch-action:pan-y;cursor:grab}figure{text-align:center;margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:22px 0}section button{text-align:left;padding:20px;background:linear-gradient(125deg,#191c30,#10121e)}section button:hover small{color:inherit}strong{display:block;font:24px Georgia;margin-top:12px}dialog{color:white;width:min(510px,92%);padding:26px}dialog::backdrop{background:#030411bb;backdrop-filter:blur(7px)}input{width:100%;margin-top:20px}footer{font-size:13px} @media(max-width:760px){main{display:block}article{padding-top:25px}h1{font-size:13vw}header b{font-size:13px}button{padding:10px}figure{margin-top:12px}}
-body{background:#05070d;color:#fff9ed;max-width:none;padding:0 6%;overflow-x:hidden}header{position:relative;z-index:2}header b{font:800 14px system-ui;letter-spacing:4px}header i{font-size:27px;vertical-align:middle}main{position:relative;min-height: min(680px,53vw);grid-template-columns:45% 55%;isolation:isolate}article{position:relative;z-index:1;pointer-events:none}article button{pointer-events:auto}article p{font-size:clamp(16px,1.35vw,21px);line-height:1.55;text-shadow:0 2px 6px black;color:#d4d8e6}h1{font:900 clamp(60px,8.85vw,164px)/.82 Arial;letter-spacing:-.075em;text-transform:uppercase;background:linear-gradient(#fff 25%,#ffddac 80%,#be8258);background-clip:text;color:transparent;margin:30px 0}figure{position:relative}canvas{display:block;width:130%;margin:-5% 0 -7% -15%;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 85%,transparent);position:relative}figure div{position:relative;display:flex;align-items:center;justify-content:center;gap:7px}button,input,dialog{border-radius:5px;background:#0f131f}button{transition:.2s}button:hover,.on{background:#ffcb86;color:#160f09}#place{min-width:45%;font-weight:bold;color:#ffda99;background:#171620;border-color:#ffc58477}section button{min-height:126px;background:radial-gradient(ellipse at 108% -30%,#443452,transparent 65%),linear-gradient(135deg,#141b2a,#0c101b);border-top:2px solid #b88e61}section button:hover{transform:translateY(-3px);color:white;border-color:#ffcd8a}section strong{font:600 22px system-ui}section button:after{content:'↗';float:right;color:#ffd497}dialog{background:linear-gradient(145deg,#22293e,#0c0f1b);border-color:#e6be8755}dialog h2{font:36px Georgia}dialog button{margin:3px}summary{cursor:pointer;color:#ffc584}nav{margin-top:24px}#sky{position:absolute;inset:0 -6vw;z-index:-1;background:radial-gradient(ellipse at 72% 45%,#29406488,transparent 52%),radial-gradient(ellipse at 56% 35%,#9f4b2b55,transparent 40%);overflow:hidden;mask-image:linear-gradient(transparent,black 15%,black 85%,transparent)}#sky span{position:absolute;width:2px;height:2px;background:white;border-radius:50%} @media(max-width:760px){header b{letter-spacing:1px;font-size:12px}h1{font-size:17vw;margin:16px 0}article p{margin:12px 0;font-size:15px}main{display:block}canvas{width:113%;margin:-4% 0 -7% -6.5%}figure div{gap:4px}#place{font-size:13px;flex:1;padding:10px 2px}figure button{min-width:36px}nav{gap:5px}nav button{font-size:13px}section{grid-template-columns:1fr 1fr;gap:8px}section button{padding:10px;overflow-wrap:anywhere}section strong{font-size:17px}section small{font-size:10px;letter-spacing:1px}}</style>
+body{background:#05070d;color:#fff9ed;max-width:none;padding:0 6%;overflow-x:hidden}header{position:relative;z-index:2}header b{font:800 14px system-ui;letter-spacing:4px}header i{font-size:27px;vertical-align:middle}main{position:relative;min-height: min(680px,53vw);grid-template-columns:45% 55%;isolation:isolate}article{position:relative;z-index:1;pointer-events:none}article button{pointer-events:auto}article p{font-size:clamp(16px,1.35vw,21px);line-height:1.55;text-shadow:0 2px 6px black;color:#d4d8e6}h1{font:900 clamp(60px,8.85vw,164px)/.82 Arial;letter-spacing:-.075em;text-transform:uppercase;background:linear-gradient(#fff 25%,#ffddac 80%,#be8258);background-clip:text;color:transparent;margin:30px 0}figure{position:relative}canvas{display:block;width:130%;margin:-5% 0 -7% -15%;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 85%,transparent);position:relative}figure div{position:relative;display:flex;align-items:center;justify-content:center;gap:7px}button,input,dialog{border-radius:5px;background:#0f131f}button{transition:.2s}button:hover,.on{background:#ffcb86;color:#160f09}#place{min-width:45%;font-weight:bold;color:#ffda99;background:#171620;border-color:#ffc58477}section button{min-height:126px;background:radial-gradient(ellipse at 108% -30%,#443452,transparent 65%),linear-gradient(135deg,#141b2a,#0c101b);border-top:2px solid #b88e61}section button:hover{transform:translateY(-3px);color:white;border-color:#ffcd8a}section strong{font:600 22px system-ui}section button:after{content:'↗';float:right;color:#ffd497}dialog{background:linear-gradient(145deg,#22293e,#0c0f1b);border-color:#e6be8755}dialog h2{font:36px Georgia}dialog button{margin:3px}summary{cursor:pointer;color:#ffc584}nav{margin-top:24px}#sky{position:absolute;inset:0 -6vw;z-index:-1;background:radial-gradient(ellipse at 72% 45%,#29406488,transparent 52%),radial-gradient(ellipse at 56% 35%,#9f4b2b55,transparent 40%);overflow:hidden;mask-image:linear-gradient(transparent,black 15%,black 85%,transparent)}#sky span{position:absolute;width:2px;height:2px;background:white;border-radius:50%} @media(max-width:760px){header b{letter-spacing:1px;font-size:12px}h1{font-size:17vw;margin:16px 0}article p{margin:12px 0;font-size:15px}main{display:block}canvas{width:113%;margin:-4% 0 -7% -6.5%}figure div{gap:4px}#place{font-size:13px;flex:1;padding:10px 2px}figure button{min-width:36px}nav{gap:5px}nav button{font-size:13px}section{grid-template-columns:1fr 1fr;gap:8px}section button{padding:10px;overflow-wrap:anywhere}section strong{font-size:17px}section small{font-size:10px;letter-spacing:1px}}body{background:#060910}header{padding:10px 0}#stage{margin:0 -6vw;width:100vw;height:clamp(580px,78svh,940px);overflow:hidden;display:flex;align-items:center;padding:0 6vw;background:radial-gradient(ellipse at 70% 40%,#285482,transparent 58%)}#c{position:absolute;inset:0;width:100%;height:100%;margin:0;mask-image:none;touch-action:pan-y}#stage:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#050912fa,#060a12bb 24%,transparent 55%),linear-gradient(0deg,#060910,transparent 25%);pointer-events:none;z-index:1}article{width:45%}article h1{font-size:clamp(42px,6.6vw,114px);overflow-wrap:anywhere;line-height:.96;letter-spacing:-.06em}article p{font-size:17px}#pathbar,aside,#statusX{position:absolute;z-index:2;display:flex;gap:6px;left:6vw}#pathbar{top:22px}aside{bottom:42px;width:88vw}#statusX{bottom:12px;color:#cad3e2;font:11px monospace}select{font:600 16px system-ui;color:#ffe0ac;background:#0c1323dd;border:1px solid #e6ca9266;border-radius:6px;min-width:0;width:min(320px,55%);padding:10px}#pathbar button{font:12px monospace}#stage button:not(.on){background:#101829bf;color:white}#stage button:disabled{opacity:.4}#stage article button{padding:14px 18px}#stage article{position:relative}nav{scroll-margin:20px}dialog{overscroll-behavior:contain}
+@media(max-aspect-ratio: 118/100),(max-width:760px){#stage{height:clamp(680px,88svh,920px);align-items:end;padding-bottom:106px}#stage:before{background:linear-gradient(0deg,#060910 14%,#060910e6 32%,transparent 60%)}article{width:100%}article h1{font-size:clamp(32px,9vw,66px);margin:10px 0}article p{font-size:14px;margin:9px 0}#pathbar button{font-size:11px;padding:9px 6px}aside button{padding:8px}#statusX{font-size:10px}#stage article button{padding:11px}#c{height:74%}}</style>
 <header><b><i>✧</i> MULTIVERSE NEXUS</b><button onclick="cat(11)">☆ Mentések</button></header>
-<main><div id=sky></div><article><small>✦ Secret Wars · Atlasz 2.0</small><h1>Battle<br>world</h1><p>Mi marad, ha az utolsó két Föld is összeütközik? Fedezd fel Doom birodalmát a kastélytól a zombik földjéig.</p><button class=on onclick="show(0)">Doom kastélya ↗</button> <button onclick="cat(2)">A történet ↓</button></article>
-<figure><canvas id=c width=960 height=740 aria-label="Battleworld sematikus földgömbje"></canvas><div><button onclick="rot(-.314159265)">←</button> <button id=place></button> <button onclick="rot(.314159265)">→</button> <button onclick="zoom(-.15)">−</button> <button onclick="zoom(.15)">+</button></div></figure></main>
+<main id=stage><canvas id=c aria-label="Térbeli atlasz, húzással forgatható"></canvas>
+<div id=pathbar><button onclick="travel(0)">01 / Kozmosz</button><button onclick="travel(1)">02 / Bolygó</button><button onclick="travel(2)">03 / Felszín</button></div>
+<article><small id=eyebrow></small><h1 id=titleX></h1><p id=desc></p><button class=on id=enter></button> <button id=read>Dosszié ↗</button></article>
+<aside><button aria-label="Előző" onclick="step(-1)">←</button><select id=picker aria-label="Úti cél"></select><button aria-label="Következő" onclick="step(1)">→</button><button id=backX onclick="travel(level-1)">Vissza</button></aside>
+<div id=statusX></div></main>
 <nav id=n></nav><input type=search id=q placeholder="Keresés minden témában…" aria-label=Keresés><section id=s></section>
-<footer>Rajongói atlasz · A térkép elrendezése illusztratív. <a href="https://share.marvel.com/comics/discover/508/secret-wars">Marvel olvasólista ↗</a></footer>
+<footer>Rajongói atlasz · A tájak és az útvonalak művészi illusztrációk. <a href="https://share.marvel.com/comics/discover/508/secret-wars">Marvel olvasólista ↗</a></footer>
 <dialog id=d><button style="float:right" onclick="d.close()">✕</button><div id=info></div></dialog>
 <script>
-const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Új tartományok','Hősök','Csapatok','Mentések']
+const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Új tartományok','Hősök','Csapatok','Mentések','Világ','Helyszínek','Szereplő','Tárgy']
 const data=`Doomstadt|A kastélyban Doom fogadja a bárókat. A trón hatalmának titkát érdemes a felszín alatt keresni.|12,14
 Deadlands|A Pajzson túl a zombivírus még a szuperhősökből is ragadozót csinált. A fal őrei az egész bolygót védik.|2,10
 Perfection|Ultron gépei a szomszédos zombikban is felhasználható nyersanyagot látnak. Mi történik, ha a két fenyegetés egyesül?|1,10
@@ -74,52 +78,90 @@ Küklopsz|Scott Summers a Főnix erejétől reméli, hogy a pusztulást újjász
 Illuminátusok|A Föld legbefolyásosabb hősei titokban keresnek kiutat az ütközésekből. A csoport akkor kezd szétesni, amikor már csak egyetlen döntést kellene közösen meghozniuk – ki nyomja meg a gombot?|20,15,18,47
 Cabal|Namor olyan szövetségeseket keres, akik készek más Földeket feláldozni. A túlélés ára hamar világossá válik, amikor társai élvezni kezdik a pusztítást.|47,44,16
 Thor Corps|A különböző valóságok Thorjai ugyanazt a törvényt szolgálják. Egy bűnügyben az áldozatok személyazonossága kezdi ki a testület világképét. • Thors #1–4|6,48,13
-A-Force|Arcadia hősnői határőrizetet és mentést is végeznek. She-Hulk vezetőként kénytelen mérlegelni, hogy saját bajtársát vagy az egész szigetet tegye ki Doom haragjának.|33,39`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k:k==8?0:k==9?1:k,r:r.split(',').map(Number)}}))
+A-Force|Arcadia hősnői határőrizetet és mentést is végeznek. She-Hulk vezetőként kénytelen mérlegelni, hogy saját bajtársát vagy az egész szigetet tegye ki Doom haragjának.|33,39
+#
+Battleworld|Doom a széthulló világokból tartományokat mentett át. A határokon a Thorok őrködnek. A régi Földek lakói többnyire nem is sejtik, hogy valaha egy másik történelem részesei voltak.|22,0,53
+#
+Wakanda|T’Challa és a fiatal tudósok az égen egy másik Földet pillantanak meg. A Black Swan nevű idegen érkezése az első nyom a közelgő ütközésekhez. • New Avengers (2013) #1|18,51,59
+Baxter Building|A Fantasztikus Négyes New York-i otthona egyszerre családi lakás és laboratórium. Reed utolsó terve éppen ezt a két feladatot ütközteti – kit vigyen magával, ha csak néhány embert menthet meg?|15,41,60
+Latvéria|Doom hazájában a tudomány és a mágia ugyanannak a kérdésnek két megközelítése. A király az égen feltűnő idegen világ mögött tudatos szándékot keres.|12,26,61
+Necropolis|A wakandai királyok nyughelye az Illuminátusok titkos tanácskozásainak színtere. A bezárt ajtók mögött egyre kevesebb idő marad eldönteni, ki viselheti a felelősséget más világok sorsáért.|51,18,56
+Brooklyn|Miles Morales szülővárosának ez a része köti össze a két Pókember történetét. Peter örökségének súlya itt hétköznapi döntésekben jelenik meg – kinek mondhatja el Miles, hogy mire képes? • Ultimate Comics Spider-Man (2011) #1–5|17,46,25
+A Város|A Maker mesterséges környezetében az idő más sebességgel telik. Miközben a külvilág alig észlel változást, odabent nemzedékek fejlesztenek új technológiákat. • Ultimate Comics Ultimates #2–4|16,25,58
+Triskelion|A S.H.I.E.L.D. központja az Ultimate világ egyik katonai jelképe. A szuperhősök itt állami irányítás alatt működnek. Érdemes összevetni a rendszert Battleworld Thorjaival. • The Ultimates (2002)|53,25
+#
+Black Swan|Yabbat Ummon Turru ismeri a világütközések szabályait. Az Illuminátusok rá vannak utalva, de egyáltalán nem biztos, hogy ugyanazt értik megmenekülés alatt.|56,51,52
+Abigail Brand|A Pajzs parancsnoka minden száműzöttben azt keresi, hogyan segíthet életben tartani a többieket. Amikor elfogynak az erősítések, a fal védelméből időnyerés lesz. • Siege (2015)|39,45
+She-Hulk|Jennifer Walters egyszerre ügyvéd, szuperhős és Arcadia bárónője. A határ megsértése után neki kell végrehajtania az ítéletet, amelyet személyesen igazságtalannak tart. • A-Force #1|33,54
+Brian Braddock|Captain Britain a brit legendák és a párhuzamos valóságok őrzőinek világából érkezik. A Doom előtti családi perben a hűség és az önfeláldozás ütközik. • Secret Wars #2|34,12
+Ultron|A gépi intelligencia Perfection területéről indít támadásokat. A zombik biológiai fertőzése és Ultron gépi hálózata ugyanazt az alapelvet követi – az ellenségből utánpótlás lesz. • Age of Ultron vs. Marvel Zombies|1,2,39
+Kitty Pryde|A szilárd anyagon áthaladó mutáns egyik változata Star-Lordban elveszített szerelmét idézi fel. A találkozás egyoldalú emlékei mutatják meg, milyen nehéz más világok túlélőivel újrakezdeni.|49,22
+#
+A mentőhajó|A Future Foundation olyan zárt rendszert tervez, amely a saját univerzumán kívül is életben tartja az utasokat. Két hajó marad fenn, két egészen eltérő utaslistával. • Secret Wars #1–3|52,15,17
+Mjolnir|Battleworldön a kalapács a törvény jele. Amikor ugyanazt a jelvényt viselő Thorok egymással kerülnek szembe, kiderül, hogy a fegyver birtoklása önmagában nem válasz arra, kit kell követni. • Thors #4|53,48`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k:k==12?3:k==14?1:k==15?5:k==8?0:k==9?1:k,r:r.split(',').map(Number)}}))
 let fav=[],k=0;try{fav=JSON.parse(localStorage.nexus||'[]')}catch{}
 function cat(i){q.value='';k=i;render();n.scrollIntoView()}
-function render(){n.innerHTML=groups.map((x,i)=>i==8||i==9?"":'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
+function render(){n.innerHTML=groups.map((x,i)=>i==8||i==9||i==12||i>13?"":'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
 s.innerHTML=data.map(({a,b,k:j},i)=>(q.value?(a+b.split('!')[0]).toLowerCase().includes(q.value.toLowerCase()):k==11?fav.includes(i):j==k)?'<button onclick="show('+i+')"><small>'+groups[j]+' / '+(i+1)+'</small><strong>'+a+'</strong></button>':'').join('')||'Nincs megjeleníthető találat.'}
 q.oninput=render;render()
 function save(i){fav=fav.includes(i)?fav.filter(x=>x!=i):[...fav,i];try{localStorage.nexus=JSON.stringify(fav)}catch{}render();show(i)}
-function show(i){if(location.hash!="#entry-"+i)history.pushState(null,"","#entry-"+i);let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2><p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');d.showModal()}
-let ctx=c.getContext('2d'),angle=0,z=1,seed=8
-const ids=[...Array.from({length:12},(_,i)=>i),33,34,35,36,37,38,39,40]
-function rand(){return (seed=seed*16807%2147483647)/2147483647}
-sky.innerHTML=Array.from({length:470},()=>'<span style="left:'+rand()*100+'%;top:'+rand()*100+'%;opacity:'+rand()+'"></span>').join('')
-let field=Float32Array.from({length:65536},rand)
-function noise(x,y){let i=Math.floor(x),j=Math.floor(y),u=x-i,v=y-j;u*=u*(3-2*u);v*=v*(3-2*v);let at=(a,b)=>field[(a&255)+256*(b&255)];return (at(i,j)*(1-u)+at(i+1,j)*u)*(1-v)+(at(i,j+1)*(1-u)+at(i+1,j+1)*u)*v}
-let tex=new Uint8ClampedArray(1024*512*3)
-for(let j=0;j<512;j++)for(let i=0;i<1024;i++){
-let x=i/64,y=j/64,h=0,t=0
-for(let f=1;f<=64;f*=2){h+=(noise(x*f,y*f)-.5)/f**.76;t+=(noise(x*f+43,y*f+16)-.5)/f**.71}
-let l=3*(i+j*1024),ice=Math.max(0,Math.abs(j-256)-190)/65,cloud=Math.max(0,t-.17)*180,land=h>.02,b=land?65+h*135+rand()*55:16+rand()*12
-let crack=Math.max(0,1-Math.abs(Math.sin(x*1.6+t*2)+Math.cos(y*2+h*2)) *22)
-let fire=crack*290+(land&&t>.08&&rand()>.86?240:0)
-tex[l]=b*(land?1.1:.4)+cloud+ice*120+fire;tex[l+1]=b+cloud+ice*145+fire*.48;tex[l+2]=b*(land?.93:2.1)+cloud+ice*160+fire*.1}
-let base=document.createElement('canvas');base.width=960;base.height=740
-let g=base.getContext('2d')
-function aura(x,y,r,col){let a=g.createRadialGradient(x,y,0,x,y,r);col.forEach(([p,v])=>a.addColorStop(p,v));g.fillStyle=a;g.fillRect(0,0,960,740)}
-aura(480,370,370,[[0,'#000'],[.76,'#4789cf'],[.82,'#a8e8ff'],[.84,'#4497ff66'],[1,'#00224400']])
-aura(275,151,240,[[0,'#fff'],[.08,'#fff6b8'],[.23,'#ff9348bb'],[1,'#ff510000']])
-for(let i=0;i<150;i++){let a=rand()*6.28,r=320+rand()*140;g.fillStyle=i%3?'#ac9f91':'#484859';g.beginPath();g.ellipse(480+Math.sin(a)*r,370+Math.cos(a)*r*.9,rand()**5*8+1,rand()*3+1,a,0,7);g.fill()}
-let img=g.getImageData(180,70,600,600),pix=img.data,uv=new Float32Array(2160000),count=0,hits=[]
-for(let j=0;j<600;j++)for(let i=0;i<600;i++){
-let x=(i-300)/300,y=(j-300)/300,r=x*x+y*y;if(r>1)continue
-let f=Math.sqrt(1-r),sun=Math.max(0,-.7*x-.75*y+.19*f),rim=(1-f)**4
-for(let val of [4*(j*600+i),Math.floor(Math.atan2(x,f)*163),Math.min(511,Math.floor(256+Math.asin(y)*162.9))*1024,.13+sun*1.35,rim,sun])uv[count++]=val}
-function draw(){
-let offset=Math.round(angle*163),sel=((Math.round(angle*10/Math.PI)%20)+20)%20
-place.textContent= data[ids[sel]].a+' ↗';place.onclick=()=>show(ids[sel])
-for(let ii=0;ii<count;){let p=uv[ii++],u=uv[ii++],v=uv[ii++],l=uv[ii++],r=uv[ii++],sun=uv[ii++];let m=3*(v+((u+offset+512)&1023)),fire=tex[m]>236&&tex[m+1]<190
-pix[p]=tex[m]*(fire?1:l)+r*(80+sun*350);pix[p+1]=tex[m+1]*(fire?1:l)+r*190+5;pix[p+2]=tex[m+2]*l+r*310+16;pix[p+3]=255}
-g.putImageData(img,180,70);ctx.clearRect(0,0,960,740);ctx.save();ctx.translate(480,370);ctx.scale(z,z);ctx.drawImage(base,-480,-370)
-ctx.strokeStyle='#ffdeab77';ctx.beginPath();ctx.ellipse(0,0,449,327,-.37,0,7);ctx.stroke();hits=[]
-for(let i=0;i<20;i++){let a=i*Math.PI/10-angle,b=[-.15,.42,-.58,.12,.74][i%5];if(Math.cos(a)<.09)continue
-let x=300*Math.sin(a)*Math.cos(b),y=300*Math.sin(b),active=i==sel;ctx.shadowBlur=14;ctx.shadowColor='#ff921b';ctx.fillStyle=active?'#fff':'#ffce87';ctx.strokeStyle='#fff9dc';ctx.beginPath();ctx.arc(x,y,active?12:7,0,7);ctx.fill();ctx.beginPath();ctx.arc(x,y,active?24:12,0,7);ctx.stroke();hits.push([480+x*z,370+y*z,i])}ctx.restore()}
-function rot(v){angle+=v;draw()}function zoom(v){z=Math.max(.75,Math.min(1.18,z+v));draw()}
-let start,last;c.onpointerdown=e=>{start=last=e.clientX;c.setPointerCapture(e.pointerId)}
-c.onpointermove=e=>{if(last!=null){rot((last-e.clientX)*4/c.clientWidth);last=e.clientX}}
-c.onpointercancel=()=>last=null;c.onpointerup=e=>{last=null;let x=e.offsetX*960/c.clientWidth,y=e.offsetY*740/c.clientHeight;if(Math.abs(e.clientX-start)<7)for(let [l,t,i] of hits)if(Math.hypot(x-l,y-t)<32){angle=i*Math.PI/10;draw();show(ids[i]);return}angle=Math.round(angle*10/Math.PI)*Math.PI/10;draw()}
-draw()
+function show(i){if(location.hash!="#entry-"+i)history.pushState(null,"","#entry-"+i);let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2><p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');let w=regions.findIndex(list=>list.includes(i));if(w>=0)info.innerHTML+='<p><button class=on onclick="land('+w+','+regions[w].indexOf(i)+')">Repülés ide ↗</button></p>';d.showModal();d.scrollTop=0}
+function land(w,j){d.close();world=w;stage.scrollIntoView();travel(2,j)}
+const vs="attribute vec2 pos;void main(){gl_Position=vec4(pos,0.,1.);}",fs="precision highp float;\nuniform vec2 res;\nuniform float mode,seed,turn,depth,fly;\nuniform vec3 tint;\nfloat hash(vec2 p){vec3 a=fract(vec3(p.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}\nfloat noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}\nmat2 rot(float a){return mat2(cos(a),sin(a),-sin(a),cos(a));}\nfloat fb(vec2 p){float v=0.,a=.54;for(int i=0;i<5;i++){v+=a*noise(p);p=rot(.72)*p*2.08+4.;a*=.5;}return v;}\nfloat ridge(vec2 p){p+=seed*12.;return noise(p)*.65+noise(p*2.7)*.25+noise(p*6.)*.1;}\nfloat surface(vec2 a){\nfloat k=ridge(a*.62),side=smoothstep(.12,2.4,abs(a.x+.45*sin(a.y)));\nfloat city=hash(floor(a*2.)+seed);\nreturn .12+side*k*k*(2.5+.7*sin(seed))+((mod(seed,3.)<1.&&a.y>3.&&city>.51)?city*city*1.75:0.);\n}\nvoid main(){\nvec2 uv=(gl_FragCoord.xy-.5*res)/res.y;float wide=res.x/res.y;\nuv.x-=wide>1.18?wide*.17:0.;uv.y-=wide>1.18?0.:.09;\nuv/=1.+fly*3.;\nvec2 p=uv*rot(.28);float r=length(uv);\nvec3 gold=vec3(1.,.57,.24),blue=vec3(.27,.58,1.);\nfloat mist=fb(p*3.+seed);\nvec3 col=vec3(.012,.019,.05)+mix(blue,tint,mist)*pow(mist,4.)*1.35;\nfor(int i=0;i<3;i++){vec2 h=p*(130.+float(i)*78.)+turn*.35;float a=hash(floor(h));col+=smoothstep(.95,1.,a)*exp(-length(fract(h)-.5)*15.)*2.;}\nif(mode<.5){\nvec2 v=p*vec2(1.,1.85);float rad=length(v);\nvec2 b=rot(rad*6.+turn)*v;\nfloat arms=pow(.5+.5*cos(3.*atan(b.y,b.x)+mist*4.),3.);\nfloat dust=fb(b*12.+seed);\ncol+=(tint*2.+vec3(.33))*exp(-rad*4.8)*(.35+arms)*dust*3.4;\ncol+=gold*exp(-rad*14.)*3.+vec3(1.,.88,.62)*exp(-rad*50.)*5.;\ncol+=tint*.014/(.006+abs(rad-.49))*smoothstep(.2,.8,mist);\ncol+=gold*.003/(.002+abs(v.y))*exp(-rad*4.);\n}else if(mode<1.5){\nvec2 v=uv/(.367+depth*.07);float l=length(v);\nvec3 sun=normalize(vec3(-.84,.53,.23));\nif(l<=1.){\nvec3 n=vec3(v,sqrt(max(0.,1.-l*l)));vec3 q=n;q.xz=rot(turn)*q.xz;\nvec2 w=vec2(atan(q.x,q.z),asin(q.y))*2.6+seed;\nfloat h=fb(w),m=fb(w*3.+h*2.);\nfloat light=max(.0,dot(n,sun));float edge=pow(1.-n.z,3.);\nvec3 rock=mix(vec3(.026,.11,.21),mix(tint,vec3(.82,.66,.48),m)*m,smoothstep(.43,.48,h));\nfloat clouds=smoothstep(.57,.74,fb(w*1.8+m*.8));\ncol=mix(rock,vec3(.95),clouds*.82)*(.09+light*1.65);\ncol+=gold*pow(m,9.)*16.*(1.-light)+blue*edge*(.55+light*4.);\ncol+=gold*.003/(.004+abs(h-.455))*smoothstep(.43,.7,m);\n}else{col+=(blue*.6+gold*max(0.,-v.x+v.y))*exp((1.-l)*23.);}\nfloat orbit=length(p*vec2(1.,2.85));\nif(l>1.||p.y<0.)col+=gold*(.00085/(.001+abs(orbit-.51))+.0003/(.001+abs(orbit-.55)));\n}else{\nvec3 ro=vec3(turn,1.18,depth*3.);\nvec3 rd=normalize(vec3(uv.x,uv.y-.16,1.));\nfloat haze=exp(-abs(rd.y)*5.);\ncol+=tint*haze*.9+gold*.024/(.016+length(uv-vec2(-.21,.19)));\nfloat ds=length(uv-vec2(-.21,.19));if(ds<.066)col=vec3(1.,.91,.73);\nfloat t=.25;\nfor(int i=0;i<76;i++){\nvec3 x=ro+t*rd;vec2 a=x.xz;\nfloat k=ridge(a*.62),side=smoothstep(.12,2.4,abs(a.x+.45*sin(a.y)));\nfloat height=.12+side*k*k*(2.5+.7*sin(seed));\nfloat city=hash(floor(a*2.)+seed);\nif(mod(seed,3.)<1.&&a.y>3.&&city>.51)height+=city*city*1.75;\nif(x.y<height){\nfloat stepSize=(.043+t*.043)*.5;\nfor(int j=0;j<6;j++){t+=x.y<surface(x.xz)?-stepSize:stepSize;stepSize*=.5;x=ro+t*rd;}\na=x.xz;float grain=fb(a*8.);\ncol=mix(vec3(.022,.032,.07),tint,k*grain*1.4);\ncol*=clamp(.65+(surface(a+vec2(.02,0))-surface(a)) * 30.,.22,1.35);col+=gold*pow(grain,6.)*2.;\nif(side<.1)col=tint*(grain+.25)+gold*pow(grain,5.)*3.;\nif(city>.51&&mod(seed,3.)<1.&&a.y>3.)col*=.35+step(.88,fract(x.y*17.))*2.;\ncol=mix(col,tint*.74,smoothstep(2.,14.,t));break;}\nt+=.043+t*.043;if(x.y>4.)break;\n}}\ncol+=vec3(.9,.76,.55)*pow(fly,5.);\ngl_FragColor=vec4(pow(max(col,vec3(0.)),vec3(.84)),1.);\n}"
+const worlds=[55,24,25],regions=[[0,1,2,3,4,5,6,7,8,9,10,11,33,34,35,36,37,38,39,40],[56,57,58,59],[60,61,62]]
+const names=['Battleworld','Föld–616','Föld–1610']
+let level=0,world=0,site=0,turn=0,depth=0,busy=false,gl=c.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true}),program,frame=0
+function setup(){
+if(!gl)return
+try{program=gl.createProgram()
+for(const [kind,source] of [[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){
+let sh=gl.createShader(kind);gl.shaderSource(sh,source);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(program,sh)}
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error('link')
+gl.useProgram(program);let buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW)
+let loc=gl.getAttribLocation(program,'pos');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0)
+}catch(e){console.warn(e);gl=null}}
+function paint(f=0){
+let id=level==2?regions[world][site]:world
+let color=[[.32,.56,1],[.94,.37,.14],[.24,.86,.75],[.79,.4,.96],[.94,.61,.26],[.26,.78,.96],[.94,.21,.33]][id%7]
+if(!gl){c.style.background='radial-gradient(circle at 65% 40%,#070d1d 8%,#244779 20%,#ffc586 20.2%,#172849 21%,transparent 34%)';return}
+let scale=Math.min(devicePixelRatio||1, (f?800:1550)/Math.max(c.clientWidth,c.clientHeight))
+let w=Math.round(c.clientWidth*scale),h=Math.round(c.clientHeight*scale)
+if(w!=c.width||h!=c.height){c.width=w;c.height=h}
+gl.viewport(0,0,w,h);let u=x=>gl.getUniformLocation(program,x)
+gl.uniform2f(u('res'),w,h);gl.uniform3f(u('tint'),...color)
+for(let [x,v] of Object.entries({mode:level,seed:id,turn,depth,fly:f}))gl.uniform1f(u(x),v)
+gl.drawArrays(gl.TRIANGLES,0,3)}
+function refresh(){
+let list=level?regions[world]:worlds,idx=level?site:world,id=list[idx]
+picker.innerHTML=list.map((j,i)=>'<option value="'+i+'">'+(level?data[j].a:names[i])+'</option>').join('')
+picker.value=idx;backX.disabled=!level
+Array.from(pathbar.children).forEach((el,i)=>el.classList.toggle('on',level==i))
+eyebrow.textContent=['MULTIVERSE NEXUS  /  3.0',names[world]+'  /  PÁLYÁN',names[world]+'  /  FELSZÍN'][level]
+titleX.textContent=level?data[id].a:names[world]
+desc.textContent=level===0?['Húsz tartomány egyetlen bolygón. Indulj el Doom kastélyától a Pajzs túlsó oldaláig.','Az Illuminátusok otthona. Kövesd az ütközések nyomait Wakandától Latvériáig.','Miles Morales és a Maker világa. Fedezd fel az Ultimate univerzumot az utolsó ütközés előtt.'][world]:data[id].b.split(/[.!•]/)[0]+'.'
+enter.textContent=level==0?'Belépés az univerzumba →':level==1?'Leszállás ↓':depth>=1?'Útvonal eleje ↺':'Repülés tovább →'
+enter.onclick=()=>travel(level+1)
+read.onclick=()=>show(level?id:worlds[world])
+statusX.textContent=(gl?'WebGL 3D':'Egyszerű nézet · WebGL nem érhető el')+'  /  '+(idx+1)+' – '+list.length+'  ·  Húzd oldalra vagy válassz célt'
+}
+function travel(to,index){
+if(busy)return
+busy=true;let old=level,initial=depth,forward=to>=level
+function change(){if(index!==undefined){if(to==0){world=index;site=0}else site=index}
+level=Math.max(0,Math.min(2,to));depth=0;turn=level==1?site*2.399:0;refresh()}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!gl){change();if(to==3)depth=initial>=1?0:initial+.5;refresh();paint();busy=false;return}
+let start=performance.now(),switched=false
+function tick(now){let t=Math.min(1,(now-start)/1050),v=t*t*(3-2*t)
+if(to==3){depth=initial+((initial>=1?0:initial+.5)-initial)*v;paint()}
+else{if(t>=.5&&!switched){change();switched=true}paint(Math.sin(Math.PI*v)*(forward?1:.75))}
+if(t<1)requestAnimationFrame(tick);else{busy=false;refresh();paint()}}
+requestAnimationFrame(tick)}
+function step(by){let len=level?regions[world].length:3;travel(level,((level?site:world)+by+len)%len)}
+picker.onchange=()=>travel(level,+picker.value)
+let x0,startX;c.onpointerdown=e=>{startX=x0=e.clientX;c.setPointerCapture(e.pointerId)}
+c.onpointermove=e=>{if(x0==null||busy)return;turn+=(e.clientX-x0)*3/c.clientWidth;x0=e.clientX;if(!frame)frame=requestAnimationFrame(()=>{frame=0;paint()})}
+c.onpointercancel=()=>x0=null;c.onpointerup=e=>{x0=null;if(Math.abs(e.clientX-startX)<5)travel(level+1)}
+onresize=()=>paint();c.onwebglcontextlost=e=>e.preventDefault();c.onwebglcontextrestored=()=>{setup();paint()}
+setup();refresh();paint()
 function route(){let match=location.hash.match(/^#entry-(\d+)$/);if(match&&data[+match[1]])show(+match[1]);else d.close()}
 onpopstate=route;d.onclose=()=>{if(location.hash.startsWith('#entry-'))history.replaceState(null,'',location.pathname+location.search)};route()</script></html>
