@@ -1,15 +1,15 @@
 <!doctype html><html lang=hu><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Multiverse Nexus • Battleworld</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1450px;padding:0 5%;background:radial-gradient(ellipse at 70% 22%,#252044,transparent 48%),#070911;color:#faf6ee;font:16px/1.6 system-ui}header,nav,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid #ffffff24}header b{letter-spacing:3px;margin-right:auto}i,small,a{color:#ffd497}small{font:12px monospace;letter-spacing:2px;text-transform:uppercase}main{display:grid;grid-template-columns:42% 58%;align-items:center}h1{font:normal clamp(40px,6vw,92px)/1 Georgia;letter-spacing:-.05em;margin:20px 0}p,footer{color:#bfc3d9}article p{max-width:430px}button,input,dialog{background:#121524;color:inherit;border:1px solid #ffffff24;border-radius:10px;padding:12px;font:inherit}button{cursor:pointer;font-size:14px}button:hover,.on{background:#ffdaa0;color:#171321}canvas{width:100%;touch-action:pan-y;cursor:grab}figure{text-align:center;margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:22px 0}section button{text-align:left;padding:20px;background:linear-gradient(125deg,#191c30,#10121e)}section button:hover small{color:inherit}strong{display:block;font:24px Georgia;margin-top:12px}dialog{color:white;width:min(510px,92%);padding:26px}dialog::backdrop{background:#030411bb;backdrop-filter:blur(7px)}input{width:100%;margin-top:20px}footer{font-size:13px} @media(max-width:760px){main{display:block}article{padding-top:25px}h1{font-size:13vw}header b{font-size:13px}button{padding:10px}figure{margin-top:12px}}
-</style>
-<header><b><i>✧</i> MULTIVERSE NEXUS</b><button onclick="cat(8)">☆ Mentések</button></header>
-<main><article><small>01 / Secret Wars · 2015</small><h1>Battleworld</h1><p>Mi marad, ha az utolsó két Föld is összeütközik? Fedezd fel Doom birodalmát a kastélytól a zombik földjéig.</p><button class=on onclick="show(0)">Doom kastélya ↗</button> <button onclick="cat(2)">A történet ↓</button></article>
-<figure><canvas id=c width=960 height=740 aria-label="Battleworld sematikus földgömbje"></canvas><div><button onclick="rot(-.65)">←</button> Húzd a forgatáshoz <button onclick="rot(.65)">→</button> <button onclick="zoom(-.15)">−</button> <button onclick="zoom(.15)">+</button></div></figure></main>
+body{background:#05070d;color:#fff9ed;max-width:none;padding:0 6%;overflow-x:hidden}header{position:relative;z-index:2}header b{font:800 14px system-ui;letter-spacing:4px}header i{font-size:27px;vertical-align:middle}main{position:relative;min-height: min(680px,53vw);grid-template-columns:45% 55%;isolation:isolate}article{position:relative;z-index:1;pointer-events:none}article button{pointer-events:auto}article p{font-size:clamp(16px,1.35vw,21px);line-height:1.55;text-shadow:0 2px 6px black;color:#d4d8e6}h1{font:900 clamp(60px,8.85vw,164px)/.82 Arial;letter-spacing:-.075em;text-transform:uppercase;background:linear-gradient(#fff 25%,#ffddac 80%,#be8258);background-clip:text;color:transparent;margin:30px 0}figure{position:relative}canvas{display:block;width:130%;margin:-5% 0 -7% -15%;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 85%,transparent);position:relative}figure div{position:relative;display:flex;align-items:center;justify-content:center;gap:7px}button,input,dialog{border-radius:5px;background:#0f131f}button{transition:.2s}button:hover,.on{background:#ffcb86;color:#160f09}#place{min-width:45%;font-weight:bold;color:#ffda99;background:#171620;border-color:#ffc58477}section button{min-height:126px;background:radial-gradient(ellipse at 108% -30%,#443452,transparent 65%),linear-gradient(135deg,#141b2a,#0c101b);border-top:2px solid #b88e61}section button:hover{transform:translateY(-3px);color:white;border-color:#ffcd8a}section strong{font:600 22px system-ui}section button:after{content:'↗';float:right;color:#ffd497}dialog{background:linear-gradient(145deg,#22293e,#0c0f1b);border-color:#e6be8755}dialog h2{font:36px Georgia}dialog button{margin:3px}summary{cursor:pointer;color:#ffc584}nav{margin-top:24px}#sky{position:absolute;inset:0 -6vw;z-index:-1;background:radial-gradient(ellipse at 72% 45%,#29406488,transparent 52%),radial-gradient(ellipse at 56% 35%,#9f4b2b55,transparent 40%);overflow:hidden;mask-image:linear-gradient(transparent,black 15%,black 85%,transparent)}#sky span{position:absolute;width:2px;height:2px;background:white;border-radius:50%} @media(max-width:760px){header b{letter-spacing:1px;font-size:12px}h1{font-size:17vw;margin:16px 0}article p{margin:12px 0;font-size:15px}main{display:block}canvas{width:113%;margin:-4% 0 -7% -6.5%}figure div{gap:4px}#place{font-size:13px;flex:1;padding:10px 2px}figure button{min-width:36px}nav{gap:5px}nav button{font-size:13px}section{grid-template-columns:1fr 1fr;gap:8px}section button{padding:10px;overflow-wrap:anywhere}section strong{font-size:17px}section small{font-size:10px;letter-spacing:1px}}</style>
+<header><b><i>✧</i> MULTIVERSE NEXUS</b><button onclick="cat(11)">☆ Mentések</button></header>
+<main><div id=sky></div><article><small>✦ Secret Wars · Atlasz 2.0</small><h1>Battle<br>world</h1><p>Mi marad, ha az utolsó két Föld is összeütközik? Fedezd fel Doom birodalmát a kastélytól a zombik földjéig.</p><button class=on onclick="show(0)">Doom kastélya ↗</button> <button onclick="cat(2)">A történet ↓</button></article>
+<figure><canvas id=c width=960 height=740 aria-label="Battleworld sematikus földgömbje"></canvas><div><button onclick="rot(-.314159265)">←</button> <button id=place></button> <button onclick="rot(.314159265)">→</button> <button onclick="zoom(-.15)">−</button> <button onclick="zoom(.15)">+</button></div></figure></main>
 <nav id=n></nav><input type=search id=q placeholder="Keresés minden témában…" aria-label=Keresés><section id=s></section>
 <footer>Rajongói atlasz · A térkép elrendezése illusztratív. <a href="https://share.marvel.com/comics/discover/508/secret-wars">Marvel olvasólista ↗</a></footer>
 <dialog id=d><button style="float:right" onclick="d.close()">✕</button><div id=info></div></dialog>
 <script>
-const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Mentések']
+const groups=['Tartományok','Szereplők','Idővonal','Világok','Kozmikus lények','Tárgyak','MCU','Elméletek','Új tartományok','Hősök','Csapatok','Mentések']
 const data=`Doomstadt|A kastélyban Doom fogadja a bárókat. A trón hatalmának titkát érdemes a felszín alatt keresni.|12,14
 Deadlands|A Pajzson túl a zombivírus még a szuperhősökből is ragadozót csinált. A fal őrei az egész bolygót védik.|2,10
 Perfection|Ultron gépei a szomszédos zombikban is felhasználható nyersanyagot látnak. Mi történik, ha a két fenyegetés egyesül?|1,10
@@ -49,25 +49,77 @@ Agamotto kulcsa|Strange öröksége hozzáférést ad T’Challának és Namorna
 Loki · 2021|A TVA szemszögéből láthatod az elágazó idővonalakat. A variánsok megértéséhez jó kiindulópont.|31
 Doctor Strange 2 · 2022|Az őrület multiverzumában bemutatja az univerzumok ütközésének veszélyét. A képregényes előzményeket a New Avengersben találod.|20
 #
-Mi lenne, ha Strange döntene?|Rajongói felvetés. Ha a seriff nyilvánosságra hozná a régi világ emlékeit, a Thorok továbbra is Doom törvényét védenék? Vesd össze a két szerepkört.|6,13`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k,r:r.split(',').map(Number)}}))
+Mi lenne, ha Strange döntene?|Rajongói felvetés. Ha a seriff nyilvánosságra hozná a régi világ emlékeit, a Thorok továbbra is Doom törvényét védenék? Vesd össze a két szerepkört.|6,13
+#
+Arcadia|A sziget védelmét She-Hulk és az A-Force látja el. Egy tengeri támadás után a hősöknek azzal is számolniuk kell, hogy a tartomány határának átlépése száműzetést ér. • A-Force #1|39,6
+Higher Avalon|Brian Braddock udvara az Artúr-mondakör és a brit szuperhőstörténetek találkozása. Doom előtt még egy bárónak is felelnie kell a családtagjai tetteiért. • Secret Wars #2|0,12
+Weirdworld|Arkon hazafelé tart, de a mágiával átitatott táj folyton átírja térképét. A lebegő szigetek között még az irányérzékénél is fontosabb, hogy kiben bízik. • Weirdworld #1|34,36
+Egyptia|Az ókori Egyiptomot idéző tartományban Khonshu uralkodik. Amikor az éjszaka rendje felborul, az egyiptomi istenek viszálya a halandók életét is átrendezi. • Secret Wars Journal #2|35,37
+2099|A jövő Bosszúállóit az Alchemax vállalat szervezi csapattá. A kérdés az, hogy kit védenek, amikor a cég érdekei ütköznek az emberekével. • Secret Wars 2099 #1|38,11
+Technopolis|Itt a páncél az életben maradás feltétele. Tony Stark és Arno versengését egy gyilkosság zavarja meg, amely a város betegségének történetéhez vezet. • Armor Wars #1|37,6
+A Pajzs|A hatalmas fal a déli fenyegetéseket tartja távol. Abigail Brandnek száműzöttekből kell olyan egységet kovácsolnia, amely egyszerre állja az élőholtak és a gépek ostromát. • Siege #1|1,2,10,33
+King James’ England|A szuperhősök a 17. század eleji Angliában élnek. Az udvarban egy színtársulat előadása politikai fegyverré válhat. • 1602 Witch Hunter Angela #1|34,35
+#
+Sue Storm|A láthatatlanság mellett erőtereket is képes létrehozni. Battleworld udvarában ő meséli el gyermekeinek a világ eredetét. Figyeld meg, mennyiben tér el a története Strange emlékeitől.|13,42,43
+Franklin Richards|Reed és Sue fia valóságokat képes teremteni. Battleworldön egyetlen kép is elárulja, milyen léptékben gondolkodik – Galactus a játszótársa.!A fináléban az általa elképzelt világokból új univerzumok születnek.|27,23
+Valeria Richards|A Future Foundation fiatal vezetője módszeresen kutatja Battleworld titkait. A családjához való hűség és a bizonyítékok eltérő irányba vezetik.|41,12
+Thanos|A Cabal mentőhajóján érkezik. A Pajzsnál felismeri, hogy a fal története legalább olyan fontos, mint a mögötte álló hadsereg.!Ben Grimmet szembesíti azzal, ki is volt korábban. Doommal szemben viszont végzetesen túlbecsüli saját erejét.|39,45
+Ben Grimm|A Fantasztikus Négyes kőtestű tagja. A csapat szétszakadását követően a bolygó védelmében kap szerepet.!Ő maga a Pajzs. Amikor elindul Doom ellen, megnyílik az út a déli seregek előtt.|39,44
+Peter Parker|A két Pókember közül ő a tapasztaltabb. Miles társaságában olyan helyre jut el Doomstadtban, ahová még a bárók sem léphetnek be.|17,14,19
+Namor|Atlantisz királyát súlyos múlt köti Wakandához. Mégis T’Challával közösen keresi meg Strange hagyatékát, mert az új világban egyikük sem boldogul egyedül.|18,29
+Jane Foster|Thor erejét viselve érkezik a mentőhajón. A Thor Corps tagjai között a saját példájával mutatja meg, hogy a méltóság és az engedelmesség két külön dolog.|6,22
+Star-Lord|Peter Quill egy bárban énekel, miközben igyekszik rejtve maradni. Amikor találkozik Kitty Pryde egy másik változatával, az ismerős arc mögött idegent talál. • Star-Lord and Kitty Pryde #1|22,11
+Küklopsz|Scott Summers a Főnix erejétől reméli, hogy a pusztulást újjászületés követi.!Doommal szemben rövid időre fölénybe kerül, de a Főnix sem menti meg.|12,22
+#
+Illuminátusok|A Föld legbefolyásosabb hősei titokban keresnek kiutat az ütközésekből. A csoport akkor kezd szétesni, amikor már csak egyetlen döntést kellene közösen meghozniuk – ki nyomja meg a gombot?|20,15,18,47
+Cabal|Namor olyan szövetségeseket keres, akik készek más Földeket feláldozni. A túlélés ára hamar világossá válik, amikor társai élvezni kezdik a pusztítást.|47,44,16
+Thor Corps|A különböző valóságok Thorjai ugyanazt a törvényt szolgálják. Egy bűnügyben az áldozatok személyazonossága kezdi ki a testület világképét. • Thors #1–4|6,48,13
+A-Force|Arcadia hősnői határőrizetet és mentést is végeznek. She-Hulk vezetőként kénytelen mérlegelni, hogy saját bajtársát vagy az egész szigetet tegye ki Doom haragjának.|33,39`.replace('Az Ultimate világ Reed Richardsszá vált tudósa','Reed Richards Ultimate-változata').split('\n#\n').flatMap((g,k)=>g.split('\n').map(l=>{let [a,b,r]=l.split('|');return {a,b,k:k==8?0:k==9?1:k,r:r.split(',').map(Number)}}))
 let fav=[],k=0;try{fav=JSON.parse(localStorage.nexus||'[]')}catch{}
 function cat(i){q.value='';k=i;render();n.scrollIntoView()}
-function render(){n.innerHTML=groups.map((x,i)=>'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
-s.innerHTML=data.map(({a,b,k:j},i)=>(q.value?(a+b.split('!')[0]).toLowerCase().includes(q.value.toLowerCase()):k==8?fav.includes(i):j==k)?'<button onclick="show('+i+')"><small>'+groups[j]+' / '+(i+1)+'</small><strong>'+a+' ↗</strong></button>':'').join('')||'Nincs megjeleníthető találat.'}
+function render(){n.innerHTML=groups.map((x,i)=>i==8||i==9?"":'<button class="'+(k==i&&!q.value?'on':'')+'" onclick="cat('+i+')">'+x+'</button>').join('')
+s.innerHTML=data.map(({a,b,k:j},i)=>(q.value?(a+b.split('!')[0]).toLowerCase().includes(q.value.toLowerCase()):k==11?fav.includes(i):j==k)?'<button onclick="show('+i+')"><small>'+groups[j]+' / '+(i+1)+'</small><strong>'+a+'</strong></button>':'').join('')||'Nincs megjeleníthető találat.'}
 q.oninput=render;render()
 function save(i){fav=fav.includes(i)?fav.filter(x=>x!=i):[...fav,i];try{localStorage.nexus=JSON.stringify(fav)}catch{}render();show(i)}
-function show(i){let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2><p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');d.showModal()}
-let ctx=c.getContext('2d'),angle=0,z=1,hits=[],pts=[],seed=4
+function show(i){if(location.hash!="#entry-"+i)history.pushState(null,"","#entry-"+i);let {a,b,k,r}=data[i], [p,t]=b.split('!');info.innerHTML='<small>'+groups[k]+'</small><h2>'+a+'</h2><p>'+p+'</p>'+(t?'<details><summary>Spoiler megnyitása</summary>'+t+'</details>':'')+'<p><button onclick="save('+i+')">'+(fav.includes(i)?'★ Eltávolítás':'☆ Mentés')+'</button></p><small>Kapcsolatok</small><br>'+r.filter(j=>j!=i).map(j=>'<button onclick="show('+j+')">'+data[j].a+'</button>').join(' ');d.showModal()}
+let ctx=c.getContext('2d'),angle=0,z=1,seed=8
+const ids=[...Array.from({length:12},(_,i)=>i),33,34,35,36,37,38,39,40]
 function rand(){return (seed=seed*16807%2147483647)/2147483647}
-for(let i=0;i<42000;i++){let a=rand()*6.283,b=Math.asin(rand()*2-1),v=Math.sin(a*7+b*4+Math.sin(b*10))+Math.cos(11*b+Math.sin(a*9))+rand()*.65;pts.push([a,b,v>1.8?'#ffd69b':v>.65?'#afa0ff':'#5249aa'])}
-function draw(){let g=ctx,R=275*z;g.clearRect(0,0,960,740);seed=88;for(let i=0;i<680;i++){g.fillStyle='#cccaff99';g.fillRect(rand()*960,rand()*740,rand()*3,2)}
-let glow=g.createRadialGradient(400,270,5,480,370,R*1.29);['#58407c','#241b56','#090b23','#7752ee88','#30177800'].forEach((x,i)=>glow.addColorStop([0,.44,.77,.78,1][i],x));g.fillStyle=glow;g.fillRect(0,0,960,740)
-g.strokeStyle='#e3c9ff55';g.beginPath();g.ellipse(480,370,430,110,-.33,0,7);g.stroke()
-function project(a,b){return [480+R*Math.sin(a+angle)*Math.cos(b),370-R*Math.sin(b),Math.cos(a+angle)*Math.cos(b)]}
-for(let [a,b,col] of pts){let [x,y,f]=project(a,b);if(f>0){g.fillStyle=col;g.globalAlpha=.35+.55*f;g.fillRect(x,y,2.7,2.7)}}g.globalAlpha=1;hits=[]
-for(let i=0;i<12;i++){let [x,y,f]=project(Math.floor(i/3)*Math.PI/2+[0,.52,-.65][i%3],[.08,-.58,.71][i%3]);if(f<.08)continue;let label=data[i].a;g.font='bold 23px system-ui';let w=g.measureText(label).width+24,L=Math.max(2,Math.min(958-w,x-w/2));g.fillStyle='#ffcb81';g.beginPath();g.arc(x,y,9,0,7);g.fill();g.fillStyle='#090915ee';g.fillRect(L,y-55,w,39);g.fillStyle='white';g.fillText(label,L+12,y-27);hits.push([L,y-55,w,i])}}
-function rot(v){angle+=v;draw()}function zoom(v){z=Math.max(.65,Math.min(1.15,z+v));draw()}
+sky.innerHTML=Array.from({length:470},()=>'<span style="left:'+rand()*100+'%;top:'+rand()*100+'%;opacity:'+rand()+'"></span>').join('')
+let field=Float32Array.from({length:65536},rand)
+function noise(x,y){let i=Math.floor(x),j=Math.floor(y),u=x-i,v=y-j;u*=u*(3-2*u);v*=v*(3-2*v);let at=(a,b)=>field[(a&255)+256*(b&255)];return (at(i,j)*(1-u)+at(i+1,j)*u)*(1-v)+(at(i,j+1)*(1-u)+at(i+1,j+1)*u)*v}
+let tex=new Uint8ClampedArray(1024*512*3)
+for(let j=0;j<512;j++)for(let i=0;i<1024;i++){
+let x=i/64,y=j/64,h=0,t=0
+for(let f=1;f<=64;f*=2){h+=(noise(x*f,y*f)-.5)/f**.76;t+=(noise(x*f+43,y*f+16)-.5)/f**.71}
+let l=3*(i+j*1024),ice=Math.max(0,Math.abs(j-256)-190)/65,cloud=Math.max(0,t-.17)*180,land=h>.02,b=land?65+h*135+rand()*55:16+rand()*12
+let crack=Math.max(0,1-Math.abs(Math.sin(x*1.6+t*2)+Math.cos(y*2+h*2)) *22)
+let fire=crack*290+(land&&t>.08&&rand()>.86?240:0)
+tex[l]=b*(land?1.1:.4)+cloud+ice*120+fire;tex[l+1]=b+cloud+ice*145+fire*.48;tex[l+2]=b*(land?.93:2.1)+cloud+ice*160+fire*.1}
+let base=document.createElement('canvas');base.width=960;base.height=740
+let g=base.getContext('2d')
+function aura(x,y,r,col){let a=g.createRadialGradient(x,y,0,x,y,r);col.forEach(([p,v])=>a.addColorStop(p,v));g.fillStyle=a;g.fillRect(0,0,960,740)}
+aura(480,370,370,[[0,'#000'],[.76,'#4789cf'],[.82,'#a8e8ff'],[.84,'#4497ff66'],[1,'#00224400']])
+aura(275,151,240,[[0,'#fff'],[.08,'#fff6b8'],[.23,'#ff9348bb'],[1,'#ff510000']])
+for(let i=0;i<150;i++){let a=rand()*6.28,r=320+rand()*140;g.fillStyle=i%3?'#ac9f91':'#484859';g.beginPath();g.ellipse(480+Math.sin(a)*r,370+Math.cos(a)*r*.9,rand()**5*8+1,rand()*3+1,a,0,7);g.fill()}
+let img=g.getImageData(180,70,600,600),pix=img.data,uv=new Float32Array(2160000),count=0,hits=[]
+for(let j=0;j<600;j++)for(let i=0;i<600;i++){
+let x=(i-300)/300,y=(j-300)/300,r=x*x+y*y;if(r>1)continue
+let f=Math.sqrt(1-r),sun=Math.max(0,-.7*x-.75*y+.19*f),rim=(1-f)**4
+for(let val of [4*(j*600+i),Math.floor(Math.atan2(x,f)*163),Math.min(511,Math.floor(256+Math.asin(y)*162.9))*1024,.13+sun*1.35,rim,sun])uv[count++]=val}
+function draw(){
+let offset=Math.round(angle*163),sel=((Math.round(angle*10/Math.PI)%20)+20)%20
+place.textContent= data[ids[sel]].a+' ↗';place.onclick=()=>show(ids[sel])
+for(let ii=0;ii<count;){let p=uv[ii++],u=uv[ii++],v=uv[ii++],l=uv[ii++],r=uv[ii++],sun=uv[ii++];let m=3*(v+((u+offset+512)&1023)),fire=tex[m]>236&&tex[m+1]<190
+pix[p]=tex[m]*(fire?1:l)+r*(80+sun*350);pix[p+1]=tex[m+1]*(fire?1:l)+r*190+5;pix[p+2]=tex[m+2]*l+r*310+16;pix[p+3]=255}
+g.putImageData(img,180,70);ctx.clearRect(0,0,960,740);ctx.save();ctx.translate(480,370);ctx.scale(z,z);ctx.drawImage(base,-480,-370)
+ctx.strokeStyle='#ffdeab77';ctx.beginPath();ctx.ellipse(0,0,449,327,-.37,0,7);ctx.stroke();hits=[]
+for(let i=0;i<20;i++){let a=i*Math.PI/10-angle,b=[-.15,.42,-.58,.12,.74][i%5];if(Math.cos(a)<.09)continue
+let x=300*Math.sin(a)*Math.cos(b),y=300*Math.sin(b),active=i==sel;ctx.shadowBlur=14;ctx.shadowColor='#ff921b';ctx.fillStyle=active?'#fff':'#ffce87';ctx.strokeStyle='#fff9dc';ctx.beginPath();ctx.arc(x,y,active?12:7,0,7);ctx.fill();ctx.beginPath();ctx.arc(x,y,active?24:12,0,7);ctx.stroke();hits.push([480+x*z,370+y*z,i])}ctx.restore()}
+function rot(v){angle+=v;draw()}function zoom(v){z=Math.max(.75,Math.min(1.18,z+v));draw()}
 let start,last;c.onpointerdown=e=>{start=last=e.clientX;c.setPointerCapture(e.pointerId)}
-c.onpointermove=e=>{if(last!=null){rot((e.clientX-last)*5/c.clientWidth);last=e.clientX}}
-c.onpointercancel=()=>last=null;c.onpointerup=e=>{last=null;if(Math.abs(e.clientX-start)>6)return;let x=e.offsetX*960/c.clientWidth,y=e.offsetY*740/c.clientHeight;for(let [l,t,w,i] of hits.reverse())if(x>=l&&x<=l+w&&y>=t&&y<t+70){show(i);break}}
-draw()</script></html>
+c.onpointermove=e=>{if(last!=null){rot((last-e.clientX)*4/c.clientWidth);last=e.clientX}}
+c.onpointercancel=()=>last=null;c.onpointerup=e=>{last=null;let x=e.offsetX*960/c.clientWidth,y=e.offsetY*740/c.clientHeight;if(Math.abs(e.clientX-start)<7)for(let [l,t,i] of hits)if(Math.hypot(x-l,y-t)<32){angle=i*Math.PI/10;draw();show(ids[i]);return}angle=Math.round(angle*10/Math.PI)*Math.PI/10;draw()}
+draw()
+function route(){let match=location.hash.match(/^#entry-(\d+)$/);if(match&&data[+match[1]])show(+match[1]);else d.close()}
+onpopstate=route;d.onclose=()=>{if(location.hash.startsWith('#entry-'))history.replaceState(null,'',location.pathname+location.search)};route()</script></html>
