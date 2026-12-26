@@ -1,0 +1,26 @@
+#atlas{margin:38px auto 55px;padding:clamp(14px,2.7vw,46px);border:1px solid #34354a;background:radial-gradient(ellipse at 18% 55%,#20274c70,transparent 58%),#0a0d18;scroll-margin:10px;border-radius:12px}
+#atlas nav{position:relative;border-color:#35354a}#atlas button[aria-pressed=true]:not(.stars8 button){background:#ffd096;color:#140e0b}
+#lens8{padding-top:15px;overflow-wrap:anywhere}
+#lens8 select,#lens8 input{width:min(100%,420px);max-width:100%;margin:8px 0;padding:12px;border:1px solid #595c73;background:#101524;color:#ffebcb;border-radius:6px}
+#lens8 h2{font:500 clamp(26px,3vw,48px)/1.13 Georgia,serif;margin:14px 0}
+#lens8 p{color:#c6cce2;max-width:60ch}
+.split8,.tree8{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:4%;margin:20px 0}
+.chart8{background:radial-gradient(ellipse,#61448060,transparent 64%),repeating-radial-gradient(circle,#aaa9f526 0 1px,transparent 1px 11%);border-radius:50%;width:min(100%,560px);margin:auto}
+.stars8{position:relative;aspect-ratio:1}
+.stars8 button{position:absolute;transform:translate(-50%,-50%);height:clamp(26px,3vw,44px);width:clamp(26px,3vw,44px);border-radius:50%;padding:0;background:none;border:none;color:white;font:10px monospace}
+.stars8 button:before{content:'';display:block;margin:auto;width:10px;height:10px;border-radius:50%;box-shadow:0 0 14px var(--c);background:radial-gradient(circle at 30% 26%,white,var(--c) 40%,#282340)}
+.stars8 button:is(:hover,:focus,[aria-pressed=true]){outline:1px solid var(--c);background:#12192e;z-index:1}
+.key8{color:#ffcd85!important}.key8 b{color:#79e5fb}.key8 i{color:#ec99ff}
+.grid8{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr));gap:10px;max-height:65svh;overflow:auto;margin-top:12px}
+.grid8 button{text-align:left;overflow:hidden}
+.grid8 .art{width:100%;height:auto;aspect-ratio:1;margin:0 0 10px}
+.mini8{width:62px;height:62px;float:left;margin-right:10px;border-radius:6px}
+.sigil{display:grid!important;place-items:center;background:radial-gradient(circle,hsl(var(--h) 54% 26%) 0 27%,#eac48b 28% 28.5%,transparent 29% 35%,#ffffff35 36%,transparent 37%),linear-gradient(135deg,#0e1321,hsl(var(--h) 50% 19%));color:#fff3da;font:500 18px Georgia}
+#info .sigil{font-size:38px;height:170px;margin:0}
+.plate8,.tier8{padding:20px;background:linear-gradient(115deg,#22273b,#101527);border:1px solid #ffffff20;border-radius:8px;margin:14px 0}
+.tier8{text-align:center;width:calc(65% + 8% * var(--i));margin:auto auto 12px}.tier8 p{margin:6px auto 12px}
+.tree8{grid-template-columns:1fr 2fr;gap:0}.tree8>div:first-child{text-align:center;border-bottom:1px solid #c9a674;padding:8px}.tree8 .mini8{margin:0 auto 12px;float:none}
+.edges8{border-left:1px solid #c9a674;max-height:54svh;overflow:auto}
+.edges8 button{display:block;width:calc(100% - 24px);margin:8px 0 8px 24px;position:relative}.edges8 button:before{content:'';position:absolute;right:100%;top:50%;width:25px;border-top:1px solid #c9a674}
+#atlas button:hover small{color:inherit}
+@media(max-width:850px){.split8{grid-template-columns:100%;gap:12px}.tier8{width:100%}.stars8 button:not(:hover,:focus,[aria-pressed=true]) span{display:none}.tree8{grid-template-columns:100%}.edges8{max-height:38svh}#atlas nav{flex-wrap:nowrap;overflow-x:auto}#atlas nav button{white-space:nowrap;flex-shrink:0}}
